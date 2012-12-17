@@ -7,24 +7,35 @@ Below are all the functions available in the public API. Private API and interna
 ##Conventions used in this document
 Any variable with _opt in the name is optional. You can either not provide a value or provide undefined. mldb will introspect other variables to correctly deduce the required function. E.g. if no docuri_opt provided by callback_opt should be - if docuri_opt is a function, mldb correctly sets callback_opt to this.
 
+<b>Database configuration</b>
  - mldb Constructor
  - mldb.configure
  - mldb.setLogger
+
+<b>Database Management</b>
  - mldb.exists
  - mldb.create
  - mldb.destroy
+
+<b>Document management</b>
  - mldb.get
  - mldb.save
  - mldb.merge
  - mldb.delete (aka mldb.remove)
+
+<b>Search</b>
  - mldb.collect
  - mldb.list
  - mldb.keyvalue
  - mldb.search
  - mldb.structuredSearch
+
+<b>ACID Transactions</b>
  - mldb.beginTransaction
  - mldb.commitTransaction
  - mldb.rollbackTransaction
+
+<b>Utility functions</b>
  - mldb.ingestcsv
  - mldb.fast
 
