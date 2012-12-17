@@ -28,4 +28,4 @@ Not a huge amount to report yet. I'll update this WIKI with documentation eventu
 Anything else required, please add an issue to the tracker.
 
 ## Additional information
- - [API] documentation
+ - [[API]] documentation
