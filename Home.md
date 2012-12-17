@@ -8,7 +8,8 @@ Not a huge amount to report yet. I'll update this WIKI with documentation eventu
 
 ## Basic use to save a document, then fetch it again:-
 
-`var mldb = require("../../mldb");
+```javascript
+  var mldb = require("../../mldb");
   var db = new mldb(); // default options
   db.save({from: "test", to: "all", body: "wibble"},"/messages/1", {collection: "messages"},function(result) {
     // now fetch it
@@ -21,6 +22,10 @@ Not a huge amount to report yet. I'll update this WIKI with documentation eventu
       });
     });
   });
-};`
+};
+```
 
 Anything else required, please add an issue to the tracker.
+
+## Additional information
+ - [API] documentation
