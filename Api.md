@@ -29,8 +29,10 @@ Any variable with _opt in the name is optional. You can either not provide a val
  - mldb.fast
 
 <a name="mldb.init">#</a> mldb <b>Constructor</b>()
+
 Lorem ipsum dolar sit amet
 
 <a name="mldb.create">#</a> mldb.<b>create</b>(callback_opt)
+
 Creates a database with the options within this mldb instance. To set the options, call configure before you call create.
 
