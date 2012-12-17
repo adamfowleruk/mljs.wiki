@@ -39,6 +39,8 @@ Any variable with _opt in the name is optional. You can either not provide a val
  - mldb.ingestcsv
  - mldb.fast
 
+##MLDB Function Details
+
 <a name="mldb.init">#</a> mldb <b>Constructor</b>()
 
 Lorem ipsum dolar sit amet
