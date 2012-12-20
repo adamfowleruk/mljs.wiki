@@ -73,6 +73,25 @@ Links: [REST API](https://docs.marklogic.com/REST/POST/v1/transactions)
 
 Returns a search api response contain a paged list of documents, with their content, and total, for all documents within a collection.
 
+```javascript
+  var db = new mldb(); // default options
+  db.setLogger(logger);
+  
+  // add three docs to the collection
+  var col = {collection: "testcol"};
+  var uris = ["/collections/1","/collections/2","/collections/3"];
+  db.save({name:"first"},uris[0],col,function(result) {
+    db.save({name:"second"},uris[1],col,function(result) {
+      db.save({name:"third"},uris[2],col,function(result) {
+
+        // get docs in collection
+        db.collect(col.collection,function(result) {
+          console.log("Total result count: " + result.doc.total);
+          // NB result.doc contains the JSON search result object from the REST API
+
+  });});});});
+```
+
 Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search)
 
 - - - -
