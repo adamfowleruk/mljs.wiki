@@ -1,6 +1,7 @@
 Welcome to the mldb wiki!
 
-Not a huge amount to report yet. I'll update this WIKI with documentation eventually. For now, check out the code within the /test/basic folder in GitHub.
+ - Please read the [[API]] documentation for all samples and functions available
+ - Also, as this is a new project, please consult [the latest status readme](https://github.com/adamfowleruk/mldb/blob/master/progress.md) on what has been tested
 
 ## Installation
 
@@ -26,6 +27,3 @@ Not a huge amount to report yet. I'll update this WIKI with documentation eventu
 ```
 
 Anything else required, please add an issue to the tracker.
-
-## Additional information
- - [[API]] documentation
