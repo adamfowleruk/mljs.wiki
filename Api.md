@@ -8,23 +8,23 @@ Below are all the functions available in the public API. Private API and interna
 Any variable with _opt in the name is optional. You can either not provide a value or provide undefined. mldb will introspect other variables to correctly deduce the required function. E.g. if no docuri_opt provided by callback_opt should be - if docuri_opt is a function, mldb correctly sets callback_opt to this.
 
 <b>Database configuration</b>
- - mldb Constructor
- - mldb.configure
- - mldb.setLogger
+ - <a href="#mldb.init@>mldb Constructor</a>
+ - <a href="#mldb.configure">mldb.configure</a>
+ - <a href="#mldb.setLogger">mldb.setLogger</a>
 
 <b>Database Management</b>
- - mldb.exists
- - mldb.create
- - mldb.destroy
+ - <a href="#mldb.exists">mldb.exists</a>
+ - <a href="#mldb.create">mldb.create</a>
+ - <a href="#mldb.destroy">mldb.destroy</a>
 
 <b>Document management</b>
- - mldb.get
- - mldb.save
- - mldb.merge
- - mldb.delete (aka mldb.remove)
+ - <a href="#mldb.get">mldb.get</a>
+ - <a href="#mldb.save">mldb.save</a>
+ - <a href="#mldb.merge">mldb.merge</a>
+ - <a href="#mldb.delete">mldb.delete</a> (aka mldb.remove)
 
 <b>Search</b>
- - mldb.collect
+ - <a href="#mldb.collect">mldb.collect</a>
  - mldb.list
  - mldb.keyvalue
  - mldb.search
