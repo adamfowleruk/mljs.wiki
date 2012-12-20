@@ -182,7 +182,7 @@ Links: [FAST mode](#mldb.fast)
 
 Performs a free text search using the default built in grammar of MarkLogic. Returns a search result set.
 
-Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search) [Search Grammar](http://docs.marklogic.com/guide/search-dev/search-api#id_41745)
+Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search) | [Search Grammar](http://docs.marklogic.com/guide/search-dev/search-api#id_41745)
 
 - - - -
 <a name="mldb.setLogger">#</a> mldb.<b>setLogger</b>()
@@ -194,7 +194,7 @@ Sets the Winston Logger used by this database driver.
 
 Performs a structured search using the REST API.
 
-Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search) [Structured Search](http://docs.marklogic.com/guide/search-dev/search-api#id_53458)
+Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search) | [Structured Search](http://docs.marklogic.com/guide/search-dev/search-api#id_53458)
 
 - - - -
 <a name="mldb.subscribe">#</a> mldb.<b>subscribe</b>(nodeurl,lat,lon,radiusmiles,callback_opt)
