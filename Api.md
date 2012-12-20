@@ -47,13 +47,13 @@ Any variable with _opt in the name is optional. You can either not provide a val
 
 ##Alphabetical function list
 
-<a name="mldb.">#</a> mldb.<b>begin</a>()
+<a name="mldb.begin">#</a> mldb.<b>begin</a>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>collect</b>()
+<a name="mldb.collect">#</a> mldb.<b>collect</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>commit</b>()
+<a name="mldb.commit">#</a> mldb.<b>commit</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>configure</b>()
+<a name="mldb.configure">#</a> mldb.<b>configure</b>()
 - - - -
 <a name="mldb.create">#</a> mldb.<b>create</b>(callback_opt)
 
@@ -63,35 +63,39 @@ Creates a database with the options within this mldb instance. To set the option
 
 Lorem ipsum dolar sit amet
 - - - -
-<a name="mldb.">#</a> <b>destroy</b>()
+<a name="mldb.delete">#</a> <b>delete</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>do</b>()
+<a name="mldb.destroy">#</a> <b>destroy</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>exists</b>()
+<a name="mldb.do">#</a> mldb.<b>do</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>fast</b>()
+<a name="mldb.exists">#</a> mldb.<b>exists</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>get</b>()
+<a name="mldb.fast">#</a> mldb.<b>fast</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>ingestcsv</b>()
+<a name="mldb.get">#</a> mldb.<b>get</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>keyvalue</b>()
+<a name="mldb.ingestcsv">#</a> mldb.<b>ingestcsv</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>list</b>()
+<a name="mldb.keyvalue">#</a> mldb.<b>keyvalue</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>merge</b>()
+<a name="mldb.list">#</a> mldb.<b>list</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>rollback</b>()
+<a name="mldb.merge">#</a> mldb.<b>merge</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>save</b>()
+<a name="mldb.rollback">#</a> mldb.<b>rollback</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>saveAll</b>()
+<a name="mldb.save">#</a> mldb.<b>save</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>search</b>()
+<a name="mldb.saveAll">#</a> mldb.<b>saveAll</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>structuredSearch</b>()
+<a name="mldb.search">#</a> mldb.<b>search</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>subscribe</b>()
+<a name="mldb.setLogger">#</a> mldb.<b>setLogger</b>()
 - - - -
-<a name="mldb.">#</a> mldb.<b>unsubscribe</b>()
+<a name="mldb.structuredSearch">#</a> mldb.<b>structuredSearch</b>()
+- - - -
+<a name="mldb.subscribe">#</a> mldb.<b>subscribe</b>()
+- - - -
+<a name="mldb.ubsubscribe">#</a> mldb.<b>unsubscribe</b>()
 - - - -
