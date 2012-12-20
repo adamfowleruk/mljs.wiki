@@ -49,16 +49,16 @@ Any variable with _opt in the name is optional. You can either not provide a val
 
 ##Alphabetical function list
 
-<a name="mldb.begin">#</a> mldb.<b>begin</a>()
+<a name="mldb.begin">#</a> mldb.<b>begin</a>(nacme_opt,callback)
 
 Begin a transaction. All altering functions subsequently called will be within this transaction boundary. Be aware that searches also execute within a transaction. Also, there is a transaction timeout on the server so it's not recommended to have longer running transactions across multiple requests.
 
 Links: [REST API](https://docs.marklogic.com/REST/POST/v1/transactions)
 
 - - - -
-<a name="mldb.collect">#</a> mldb.<b>collect</b>()
+<a name="mldb.collect">#</a> mldb.<b>collect</b>(collection,fields_opt,callback_opt)
 - - - -
-<a name="mldb.commit">#</a> mldb.<b>commit</b>()
+<a name="mldb.commit">#</a> mldb.<b>commit</b>(callback)
 - - - -
 <a name="mldb.configure">#</a> mldb.<b>configure</b>()
 - - - -
@@ -70,39 +70,39 @@ Creates a database with the options within this mldb instance. To set the option
 
 Lorem ipsum dolar sit amet
 - - - -
-<a name="mldb.delete">#</a> mldb.<b>delete</b>()
+<a name="mldb.delete">#</a> mldb.<b>delete</b>(docuri,callback_opt)
 - - - -
-<a name="mldb.destroy">#</a> mldb.<b>destroy</b>()
+<a name="mldb.destroy">#</a> mldb.<b>destroy</b>(callback_opt)
 - - - -
-<a name="mldb.do">#</a> mldb.<b>do</b>()
+<a name="mldb.do">#</a> mldb.<b>do</b>(options_opt,content_opt,callback_opt)
 - - - -
-<a name="mldb.exists">#</a> mldb.<b>exists</b>()
+<a name="mldb.exists">#</a> mldb.<b>exists</b>(callback)
 - - - -
-<a name="mldb.fast">#</a> mldb.<b>fast</b>()
+<a name="mldb.fast">#</a> mldb.<b>fast</b>(callback_opt)
 - - - -
-<a name="mldb.get">#</a> mldb.<b>get</b>()
+<a name="mldb.get">#</a> mldb.<b>get</b>(docuri,callback_opt)
 - - - -
-<a name="mldb.ingestcsv">#</a> mldb.<b>ingestcsv</b>()
+<a name="mldb.ingestcsv">#</a> mldb.<b>ingestcsv</b>(csvdata,docid_opt,callback_opt)
 - - - -
-<a name="mldb.keyvalue">#</a> mldb.<b>keyvalue</b>()
+<a name="mldb.keyvalue">#</a> mldb.<b>keyvalue</b>(key,value,keytype_opt,callback_opt)
 - - - -
-<a name="mldb.list">#</a> mldb.<b>list</b>()
+<a name="mldb.list">#</a> mldb.<b>list</b>(directory,callback_opt)
 - - - -
-<a name="mldb.merge">#</a> mldb.<b>merge</b>()
+<a name="mldb.merge">#</a> mldb.<b>merge</b>(json,docuri,callback_opt)
 - - - -
-<a name="mldb.rollback">#</a> mldb.<b>rollback</b>()
+<a name="mldb.rollback">#</a> mldb.<b>rollback</b>(callback)
 - - - -
-<a name="mldb.save">#</a> mldb.<b>save</b>()
+<a name="mldb.save">#</a> mldb.<b>save</b>(json,docuri_opt,props_opt,callback_opt)
 - - - -
-<a name="mldb.saveAll">#</a> mldb.<b>saveAll</b>()
+<a name="mldb.saveAll">#</a> mldb.<b>saveAll</b>(doc_array,uri_array_opt,callback_opt)
 - - - -
-<a name="mldb.search">#</a> mldb.<b>search</b>()
+<a name="mldb.search">#</a> mldb.<b>search</b>(query_opt,options_opt,callback)
 - - - -
 <a name="mldb.setLogger">#</a> mldb.<b>setLogger</b>()
 - - - -
-<a name="mldb.structuredSearch">#</a> mldb.<b>structuredSearch</b>()
+<a name="mldb.structuredSearch">#</a> mldb.<b>structuredSearch</b>(query_opt,options_opt,callback)
 - - - -
-<a name="mldb.subscribe">#</a> mldb.<b>subscribe</b>()
+<a name="mldb.subscribe">#</a> mldb.<b>subscribe</b>(nodeurl,lat,lon,radiusmiles,callback_opt)
 - - - -
-<a name="mldb.ubsubscribe">#</a> mldb.<b>unsubscribe</b>()
+<a name="mldb.ubsubscribe">#</a> mldb.<b>unsubscribe</b>(nodeurl,callback_opt)
 - - - -
