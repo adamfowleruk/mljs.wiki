@@ -49,7 +49,7 @@ Any variable with _opt in the name is optional. You can either not provide a val
 
 ##Alphabetical function list
 
-<a name="mldb.begin">#</a> mldb.<b>begin</a>(nacme_opt,callback)
+<a name="mldb.begin">#</a> mldb.<b>begin</b>(name_opt,callback)
 
 Begin a transaction. All altering functions subsequently called will be within this transaction boundary. Be aware that searches also execute within a transaction. Also, there is a transaction timeout on the server so it's not recommended to have longer running transactions across multiple requests.
 
@@ -57,40 +57,112 @@ Links: [REST API](https://docs.marklogic.com/REST/POST/v1/transactions)
 
 - - - -
 <a name="mldb.collect">#</a> mldb.<b>collect</b>(collection,fields_opt,callback_opt)
+
+Returns a search api response contain a paged list of documents, with their content, and total, for all documents within a collection.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.commit">#</a> mldb.<b>commit</b>(callback)
+
+Commits a transaction.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.configure">#</a> mldb.<b>configure</b>()
+
+Configures the database driver to access a particular database.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.create">#</a> mldb.<b>create</b>(callback_opt)
 
 Creates a database with the options within this mldb instance. To set the options, call configure before you call create.
+
+Links: [REST API]()
+
 - - - - 
 <a name="mldb.init">#</a> mldb <b>Constructor</b>()
 
-Lorem ipsum dolar sit amet
+Creates an instance of the database driver with the default (vanilla local server) configuration
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.delete">#</a> mldb.<b>delete</b>(docuri,callback_opt)
+
+Deletes the document with the provided URI from the database.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.destroy">#</a> mldb.<b>destroy</b>(callback_opt)
+
+Destroys this content database and REST API instance.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.do">#</a> mldb.<b>do</b>(options_opt,content_opt,callback_opt)
+
+Performs the specified REST API call. This is a wrapper around the internal MLDB workings, so you get the benefits of all the authentication and connection maintenance being handled for you. This is intended for use by developers who need to execute their own custom resource handlers, or newly available REST API features before this driver has been updated.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.exists">#</a> mldb.<b>exists</b>(callback)
+
+Checks whether this database exists AND has a REST API instance to access it.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.fast">#</a> mldb.<b>fast</b>(callback_opt)
+
+Specifies that all subsequent requests should execute in fast (parallel) mode. Only applies to utility functions that perform multiple REST calls.
+
 - - - -
 <a name="mldb.get">#</a> mldb.<b>get</b>(docuri,callback_opt)
+
+Fetches the document at the specified URI.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.ingestcsv">#</a> mldb.<b>ingestcsv</b>(csvdata,docid_opt,callback_opt)
+
+Ingests a CSV file, chunking if necessary. This function is FAST parallelisation aware.
+
 - - - -
 <a name="mldb.keyvalue">#</a> mldb.<b>keyvalue</b>(key,value,keytype_opt,callback_opt)
+
+Performs a simple key-value search. Useful if you want a list of documents (typically JSON) with keys that match a particular value. Useful if you have, for example, categories.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.list">#</a> mldb.<b>list</b>(directory,callback_opt)
+
+Returns all documents as a search api result set within a particular directory.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.merge">#</a> mldb.<b>merge</b>(json,docuri,callback_opt)
+
+Merges the specified JSON with the document at the specified URI. Currently performs a get followed by a save.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.rollback">#</a> mldb.<b>rollback</b>(callback)
+
+Abandons a currently open transaction.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.save">#</a> mldb.<b>save</b>(json,docuri_opt,props_opt,callback_opt)
 - - - -
