@@ -165,16 +165,51 @@ Links: [REST API]()
 
 - - - -
 <a name="mldb.save">#</a> mldb.<b>save</b>(json,docuri_opt,props_opt,callback_opt)
+
+Saves or updates a document. If no URI is specified, one is generated for you by using JavaScript's random number generator. Currently the props_opt JSON object only supports the collection parameter, and you can only specify one collection. This is in line with the REST API document POST call.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.saveAll">#</a> mldb.<b>saveAll</b>(doc_array,uri_array_opt,callback_opt)
+
+Helper method to save a set of documents in a single call. Actually performs multiple REST API calls. Is FAST parallelisation aware.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.search">#</a> mldb.<b>search</b>(query_opt,options_opt,callback)
+
+Performs a free text search using the default built in grammar of MarkLogic. Returns a search result set.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.setLogger">#</a> mldb.<b>setLogger</b>()
+
+Sets the Winston Logger used by this database driver.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.structuredSearch">#</a> mldb.<b>structuredSearch</b>(query_opt,options_opt,callback)
+
+Performs a structured search using the REST API.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.subscribe">#</a> mldb.<b>subscribe</b>(nodeurl,lat,lon,radiusmiles,callback_opt)
+
+Uses Adam Fowler's (Me!) subscribe custom REST API resource to subscribe a node (RESTful web service URL) to a geospatial search. Uses the Alerting Framework to send matching documents - as they arrive - to the nodeurl REST endpoint provided.
+
+Links: [REST API]()
+
 - - - -
 <a name="mldb.ubsubscribe">#</a> mldb.<b>unsubscribe</b>(nodeurl,callback_opt)
+
+Unsubscribes a nodeurl from all alerts. Uses Adam Fowler's (Me!) custom subscribe REST API resource and the Alerting framework.
+
+Links: [REST API]()
+
 - - - -
