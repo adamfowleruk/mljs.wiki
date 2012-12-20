@@ -60,14 +60,14 @@ Links: [REST API](https://docs.marklogic.com/REST/POST/v1/transactions)
 
 Returns a search api response contain a paged list of documents, with their content, and total, for all documents within a collection.
 
-Links: [REST API]()
+Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search)
 
 - - - -
 <a name="mldb.commit">#</a> mldb.<b>commit</b>(callback)
 
 Commits a transaction.
 
-Links: [REST API]()
+Links: [REST API](http://docs.marklogic.com/REST/POST/v1/transactions/*)
 
 - - - -
 <a name="mldb.configure">#</a> mldb.<b>configure</b>()
@@ -95,7 +95,7 @@ Links: [REST API]()
 
 Deletes the document with the provided URI from the database.
 
-Links: [REST API]()
+Links: [REST API](https://docs.marklogic.com/REST/DELETE/v1/documents)
 
 - - - -
 <a name="mldb.destroy">#</a> mldb.<b>destroy</b>(callback_opt)
@@ -128,7 +128,7 @@ Specifies that all subsequent requests should execute in fast (parallel) mode. O
 
 Fetches the document at the specified URI.
 
-Links: [REST API]()
+Links: [REST API](https://docs.marklogic.com/REST/GET/v1/documents)
 
 - - - -
 <a name="mldb.ingestcsv">#</a> mldb.<b>ingestcsv</b>(csvdata,docid_opt,callback_opt)
@@ -140,14 +140,14 @@ Ingests a CSV file, chunking if necessary. This function is FAST parallelisation
 
 Performs a simple key-value search. Useful if you want a list of documents (typically JSON) with keys that match a particular value. Useful if you have, for example, categories.
 
-Links: [REST API]()
+Links: [REST API](https://docs.marklogic.com/REST/GET/v1/keyvalue)
 
 - - - -
 <a name="mldb.list">#</a> mldb.<b>list</b>(directory,callback_opt)
 
 Returns all documents as a search api result set within a particular directory.
 
-Links: [REST API]()
+Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search)
 
 - - - -
 <a name="mldb.merge">#</a> mldb.<b>merge</b>(json,docuri,callback_opt)
@@ -161,14 +161,14 @@ Links: [REST API]()
 
 Abandons a currently open transaction.
 
-Links: [REST API]()
+Links: [REST API](http://docs.marklogic.com/REST/POST/v1/transactions/*)
 
 - - - -
 <a name="mldb.save">#</a> mldb.<b>save</b>(json,docuri_opt,props_opt,callback_opt)
 
 Saves or updates a document. If no URI is specified, one is generated for you by using JavaScript's random number generator. Currently the props_opt JSON object only supports the collection parameter, and you can only specify one collection. This is in line with the REST API document POST call.
 
-Links: [REST API]()
+Links: [REST API](https://docs.marklogic.com/REST/PUT/v1/documents)
 
 - - - -
 <a name="mldb.saveAll">#</a> mldb.<b>saveAll</b>(doc_array,uri_array_opt,callback_opt)
@@ -182,21 +182,19 @@ Links: [REST API]()
 
 Performs a free text search using the default built in grammar of MarkLogic. Returns a search result set.
 
-Links: [REST API]()
+Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search) [Search Grammar](http://docs.marklogic.com/guide/search-dev/search-api#id_41745)
 
 - - - -
 <a name="mldb.setLogger">#</a> mldb.<b>setLogger</b>()
 
 Sets the Winston Logger used by this database driver.
 
-Links: [REST API]()
-
 - - - -
 <a name="mldb.structuredSearch">#</a> mldb.<b>structuredSearch</b>(query_opt,options_opt,callback)
 
 Performs a structured search using the REST API.
 
-Links: [REST API]()
+Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search) [Structured Search](http://docs.marklogic.com/guide/search-dev/search-api#id_53458)
 
 - - - -
 <a name="mldb.subscribe">#</a> mldb.<b>subscribe</b>(nodeurl,lat,lon,radiusmiles,callback_opt)
