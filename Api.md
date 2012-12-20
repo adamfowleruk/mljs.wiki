@@ -63,9 +63,9 @@ Creates a database with the options within this mldb instance. To set the option
 
 Lorem ipsum dolar sit amet
 - - - -
-<a name="mldb.delete">#</a> <b>delete</b>()
+<a name="mldb.delete">#</a> mldb.<b>delete</b>()
 - - - -
-<a name="mldb.destroy">#</a> <b>destroy</b>()
+<a name="mldb.destroy">#</a> mldb.<b>destroy</b>()
 - - - -
 <a name="mldb.do">#</a> mldb.<b>do</b>()
 - - - -
