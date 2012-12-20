@@ -45,13 +45,53 @@ Any variable with _opt in the name is optional. You can either not provide a val
  - <a href="#mldb.ingestcsv">mldb.ingestcsv</a> - Ingest a CSV file (FAST aware)
  - <a href="#mldb.fast">mldb.fast</a> - Wrap functions so they execute in parallel (see each function's docs)
 
-##MLDB Function Details
+##Alphabetical function list
 
-<a name="mldb.init">#</a> mldb <b>Constructor</b>()
-
-Lorem ipsum dolar sit amet
+<a name="mldb.">#</a> mldb.<b>begin</a>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>collect</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>commit</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>configure</b>()
 - - - -
 <a name="mldb.create">#</a> mldb.<b>create</b>(callback_opt)
 
 Creates a database with the options within this mldb instance. To set the options, call configure before you call create.
 - - - - 
+<a name="mldb.init">#</a> mldb <b>Constructor</b>()
+
+Lorem ipsum dolar sit amet
+- - - -
+<a name="mldb.">#</a> <b>destroy</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>do</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>exists</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>fast</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>get</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>ingestcsv</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>keyvalue</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>list</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>merge</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>rollback</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>save</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>saveAll</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>search</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>structuredSearch</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>subscribe</b>()
+- - - -
+<a name="mldb.">#</a> mldb.<b>unsubscribe</b>()
+- - - -
