@@ -53,6 +53,19 @@ Any variable with _opt in the name is optional. You can either not provide a val
 
 Begin a transaction. All altering functions subsequently called will be within this transaction boundary. Be aware that searches also execute within a transaction. Also, there is a transaction timeout on the server so it's not recommended to have longer running transactions across multiple requests.
 
+```javascript
+var db = new mldb();
+db.begin("mytrans", function(result) {
+  db.save({title: "first"},"/docs/1", function (sr1) {
+  db.save({title: "second"},"/docs/2",function (sr2) {
+  db.commit(function (cr) {
+    if (cr.inError()) {
+      console.log("error: " + JSON.stringify(cr.error));
+    } else {
+      console.log("success");
+    }
+})})})});
+```
 Links: [REST API](https://docs.marklogic.com/REST/POST/v1/transactions)
 
 - - - -
