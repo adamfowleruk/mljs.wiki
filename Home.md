@@ -1,6 +1,6 @@
 Welcome to the mldb wiki!
 
- - Please read the [[API]] documentation for all samples and functions available
+ - Please read [the API documentation](https://github.com/adamfowleruk/mldb/wiki/Api) for all samples and functions available
  - Also, as this is a new project, please consult [the latest status readme](https://github.com/adamfowleruk/mldb/blob/master/progress.md) on what has been tested
 
 ## Installation
