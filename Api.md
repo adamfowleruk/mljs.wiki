@@ -80,7 +80,7 @@ Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search)
 
 Commits a transaction.
 
-__See example in [db.save](#db.save) above.__
+__See example in [db.begin](#db.begin) above.__
 
 Links: [REST API](http://docs.marklogic.com/REST/POST/v1/transactions/*)
 
