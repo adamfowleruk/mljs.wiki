@@ -74,7 +74,7 @@ Links: [REST API](http://docs.marklogic.com/REST/POST/v1/transactions/*)
 
 Configures the database driver to access a particular database.
 
-Links: [REST API]()
+Links: [REST API](https://docs.marklogic.com/REST/POST/v1/rest-apis)
 
 - - - -
 <a name="mldb.create">#</a> mldb.<b>create</b>(callback_opt)
@@ -88,8 +88,6 @@ Links: [REST API]()
 
 Creates an instance of the database driver with the default (vanilla local server) configuration
 
-Links: [REST API]()
-
 - - - -
 <a name="mldb.delete">#</a> mldb.<b>delete</b>(docuri,callback_opt)
 
@@ -102,14 +100,14 @@ Links: [REST API](https://docs.marklogic.com/REST/DELETE/v1/documents)
 
 Destroys this content database and REST API instance.
 
-Links: [REST API]()
+Links: [REST API](https://docs.marklogic.com/REST/DELETE/v1/rest-apis/*)
 
 - - - -
 <a name="mldb.do">#</a> mldb.<b>do</b>(options_opt,content_opt,callback_opt)
 
 Performs the specified REST API call. This is a wrapper around the internal MLDB workings, so you get the benefits of all the authentication and connection maintenance being handled for you. This is intended for use by developers who need to execute their own custom resource handlers, or newly available REST API features before this driver has been updated.
 
-Links: [REST API]()
+Links: [REST API](https://docs.marklogic.com/REST/GET/v1/rest-apis)
 
 - - - -
 <a name="mldb.exists">#</a> mldb.<b>exists</b>(callback)
@@ -135,6 +133,8 @@ Links: [REST API](https://docs.marklogic.com/REST/GET/v1/documents)
 
 Ingests a CSV file, chunking if necessary. This function is FAST parallelisation aware.
 
+Links: [FAST mode](#mldb.fast)
+
 - - - -
 <a name="mldb.keyvalue">#</a> mldb.<b>keyvalue</b>(key,value,keytype_opt,callback_opt)
 
@@ -152,9 +152,9 @@ Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search)
 - - - -
 <a name="mldb.merge">#</a> mldb.<b>merge</b>(json,docuri,callback_opt)
 
-Merges the specified JSON with the document at the specified URI. Currently performs a get followed by a save.
+Utility method. Merges the specified JSON with the document at the specified URI. Currently performs a get followed by a save.
 
-Links: [REST API]()
+Links: [mldb.get](#mldb.get) [mldb.save](#mldb.save)
 
 - - - -
 <a name="mldb.rollback">#</a> mldb.<b>rollback</b>(callback)
@@ -175,7 +175,7 @@ Links: [REST API](https://docs.marklogic.com/REST/PUT/v1/documents)
 
 Helper method to save a set of documents in a single call. Actually performs multiple REST API calls. Is FAST parallelisation aware.
 
-Links: [REST API]()
+Links: [FAST mode](#mldb.fast)
 
 - - - -
 <a name="mldb.search">#</a> mldb.<b>search</b>(query_opt,options_opt,callback)
@@ -201,13 +201,9 @@ Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search) [Structured Sear
 
 Uses Adam Fowler's (Me!) subscribe custom REST API resource to subscribe a node (RESTful web service URL) to a geospatial search. Uses the Alerting Framework to send matching documents - as they arrive - to the nodeurl REST endpoint provided.
 
-Links: [REST API]()
-
 - - - -
 <a name="mldb.ubsubscribe">#</a> mldb.<b>unsubscribe</b>(nodeurl,callback_opt)
 
 Unsubscribes a nodeurl from all alerts. Uses Adam Fowler's (Me!) custom subscribe REST API resource and the Alerting framework.
-
-Links: [REST API]()
 
 - - - -
