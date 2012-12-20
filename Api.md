@@ -8,36 +8,42 @@ Below are all the functions available in the public API. Private API and interna
 Any variable with _opt in the name is optional. You can either not provide a value or provide undefined. mldb will introspect other variables to correctly deduce the required function. E.g. if no docuri_opt provided by callback_opt should be - if docuri_opt is a function, mldb correctly sets callback_opt to this.
 
 <b>Database configuration</b>
- - <a href="#mldb.init">mldb Constructor</a>
- - <a href="#mldb.configure">mldb.configure</a>
- - <a href="#mldb.setLogger">mldb.setLogger</a>
+ - <a href="#mldb.init">mldb Constructor</a> - Basic constructor. Sets initial default configuration
+ - <a href="#mldb.configure">mldb.configure</a> - Override the default (vanilla install) db configuration
+ - <a href="#mldb.setLogger">mldb.setLogger</a> - Override the default (console) Winston logger
 
 <b>Database Management</b>
- - <a href="#mldb.exists">mldb.exists</a>
- - <a href="#mldb.create">mldb.create</a>
- - <a href="#mldb.destroy">mldb.destroy</a>
+ - <a href="#mldb.exists">mldb.exists</a> (aka mldb.test) - Check if a database exists AND it has a valid REST API endpoint
+ - <a href="#mldb.create">mldb.create</a> - Create a REST API instance, and it's content database
+ - <a href="#mldb.destroy">mldb.destroy</a> - Destroy a REST API instance, and it's content database
 
 <b>Document management</b>
- - <a href="#mldb.get">mldb.get</a>
- - <a href="#mldb.save">mldb.save</a>
- - <a href="#mldb.merge">mldb.merge</a>
- - <a href="#mldb.delete">mldb.delete</a> (aka mldb.remove)
+ - <a href="#mldb.get">mldb.get</a> - Fetch a document by uri (aka id)
+ - <a href="#mldb.save">mldb.save</a> - Save or Update a document
+ - <a href="#mldb.saveAll">mldb.saveAll</a> - Save or Update a set of documents (FAST aware)
+ - <a href="#mldb.merge">mldb.merge</a> - Merge an existing JSON document with the provided information
+ - <a href="#mldb.delete">mldb.delete</a> (aka mldb.remove) - Delete a document
 
 <b>Search</b>
- - <a href="#mldb.collect">mldb.collect</a>
- - <a href="#mldb.list">mldb.list</a>
- - <a href="#mldb.keyvalue">mldb.keyvalue</a>
- - <a href="#mldb.search">mldb.search</a>
- - <a href="#mldb.structuredSearch">mldb.structuredSearch</a>
+ - <a href="#mldb.collect">mldb.collect</a> - Fetch documents in a collection
+ - <a href="#mldb.list">mldb.list</a> - Fetch documents in a directory
+ - <a href="#mldb.keyvalue">mldb.keyvalue</a> - Fetch document by value (key, element, attribute)
+ - <a href="#mldb.search">mldb.search</a> - Plain text query using default grammar
+ - <a href="#mldb.structuredSearch">mldb.structuredSearch</a> - Perform structured search
 
 <b>ACID Transactions</b>
- - <a href="#mldb.begin">mldb.beginTransaction</a>
- - <a href="#mldb.commit">mldb.commitTransaction</a>
- - <a href="#mldb.rollback">mldb.rollbackTransaction</a>
+ - <a href="#mldb.begin">mldb.beginTransaction</a> (aka mldb.begin) - Start transaction
+ - <a href="#mldb.commit">mldb.commitTransaction</a> (aka mldb.commit) - Commit transaction
+ - <a href="#mldb.rollback">mldb.rollbackTransaction</a> (aka mldb.rollback) - Abandon transaction
+
+<b>REST API Extensions</b>
+ - <a href="#mldb.do">mldb.do</a> - Perform your own REST API call using mldb's helpers (E.g. new function, or your own extension)
+ - <a href="#mldb.subscribe">mldb.subscribe</a> - subscribe to geospatial alert
+ - <a href="#mldb.unsubscribe">mldb.unsubscribe</a> - unsubscribe to geospatial alert
 
 <b>Utility functions</b>
- - <a href="#mldb.ingestcsv">mldb.ingestcsv</a>
- - <a href="#mldb.fast">mldb.fast</a>
+ - <a href="#mldb.ingestcsv">mldb.ingestcsv</a> - Ingest a CSV file (FAST aware)
+ - <a href="#mldb.fast">mldb.fast</a> - Wrap functions so they execute in parallel (see each function's docs)
 
 ##MLDB Function Details
 
