@@ -21,6 +21,7 @@ Any variable with _opt in the name is optional. You can either not provide a val
 
 <b>Document management</b>
  - <a href="#mldb.get">mldb.get</a> - Fetch a document by uri (aka id)
+ - <a href="#mldb.metadata">mldb.metadata</a> - Fetch a document's metadata by uri
  - <a href="#mldb.save">mldb.save</a> - Save or Update a document
  - <a href="#mldb.saveAll">mldb.saveAll</a> - Save or Update a set of documents (FAST aware)
  - <a href="#mldb.merge">mldb.merge</a> - Merge an existing JSON document with the provided information
@@ -188,6 +189,13 @@ Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search)
 Utility method. Merges the specified JSON with the document at the specified URI. Currently performs a get followed by a save.
 
 Links: [mldb.get](#mldb.get) | [mldb.save](#mldb.save)
+
+- - - -
+<a name="mldb.metadata">#</a> mldb.<b>metadata</b>(docuri,callback_opt)
+
+Returns all of a document's metadata. Includes all properties, collections, permissions, quality.
+
+Links: [REST API](https://docs.marklogic.com/REST/GET/v1/documents)
 
 - - - -
 <a name="mldb.rollback">#</a> mldb.<b>rollback</b>(callback)
