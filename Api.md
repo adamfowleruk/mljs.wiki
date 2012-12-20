@@ -7,6 +7,8 @@ Below are all the functions available in the public API. Private API and interna
 ##Conventions used in this document
 Any variable with _opt in the name is optional. You can either not provide a value or provide undefined. mldb will introspect other variables to correctly deduce the required function. E.g. if no docuri_opt provided by callback_opt should be - if docuri_opt is a function, mldb correctly sets callback_opt to this.
 
+##Function categories
+
 <b>Driver configuration</b>
  - <a href="#mldb.init">mldb Constructor</a> - Basic constructor. Sets initial default configuration
  - <a href="#mldb.configure">mldb.configure</a> - Override the default (vanilla install) db configuration
@@ -48,6 +50,11 @@ Any variable with _opt in the name is optional. You can either not provide a val
 ##Alphabetical function list
 
 <a name="mldb.begin">#</a> mldb.<b>begin</a>()
+
+Begin a transaction. All altering functions subsequently called will be within this transaction boundary. Be aware that searches also execute within a transaction. Also, there is a transaction timeout on the server so it's not recommended to have longer running transactions across multiple requests.
+
+Links: [REST API](https://docs.marklogic.com/REST/POST/v1/transactions)
+
 - - - -
 <a name="mldb.collect">#</a> mldb.<b>collect</b>()
 - - - -
