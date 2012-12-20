@@ -13,7 +13,7 @@ Not a huge amount to report yet. I'll update this WIKI with documentation eventu
   var db = new mldb(); // default options
   db.save({from: "test", to: "all", body: "wibble"},"/messages/1", {collection: "messages"},function(result) {
     // now fetch it
-    var doc = db.get("/messages/1", function(result) {
+    db.get("/messages/1", function(result) {
       // now print it
       logger.debug("****** Doc content: " + JSON.stringify(result.doc));
       // now delete it
