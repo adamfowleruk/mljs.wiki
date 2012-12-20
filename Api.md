@@ -154,7 +154,7 @@ Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search)
 
 Utility method. Merges the specified JSON with the document at the specified URI. Currently performs a get followed by a save.
 
-Links: [mldb.get](#mldb.get) [mldb.save](#mldb.save)
+Links: [mldb.get](#mldb.get) | [mldb.save](#mldb.save)
 
 - - - -
 <a name="mldb.rollback">#</a> mldb.<b>rollback</b>(callback)
