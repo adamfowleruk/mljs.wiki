@@ -7,7 +7,7 @@ Below are all the functions available in the public API. Private API and interna
 ##Conventions used in this document
 Any variable with _opt in the name is optional. You can either not provide a value or provide undefined. mldb will introspect other variables to correctly deduce the required function. E.g. if no docuri_opt provided by callback_opt should be - if docuri_opt is a function, mldb correctly sets callback_opt to this.
 
-<b>Database configuration</b>
+<b>Driver configuration</b>
  - <a href="#mldb.init">mldb Constructor</a> - Basic constructor. Sets initial default configuration
  - <a href="#mldb.configure">mldb.configure</a> - Override the default (vanilla install) db configuration
  - <a href="#mldb.setLogger">mldb.setLogger</a> - Override the default (console) Winston logger
