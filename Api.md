@@ -129,6 +129,15 @@ db.configure(options);
 
 Links: [REST API](https://docs.marklogic.com/REST/POST/v1/rest-apis)
 
+- - - - 
+<a name="mldb.init">#</a> mldb <b>Constructor</b>()
+
+Creates an instance of the database driver with the default (vanilla local server) configuration
+
+```javascript
+var db = new mldb();
+```
+
 - - - -
 <a name="mldb.create">#</a> mldb.<b>create</b>(callback_opt)
 
@@ -142,15 +151,6 @@ db.create(function(result) {
 ```
 
 Links: [REST API]()
-
-- - - - 
-<a name="mldb.init">#</a> mldb <b>Constructor</b>()
-
-Creates an instance of the database driver with the default (vanilla local server) configuration
-
-```javascript
-var db = new mldb();
-```
 
 - - - -
 <a name="mldb.delete">#</a> mldb.<b>delete</b>(docuri,callback_opt)
