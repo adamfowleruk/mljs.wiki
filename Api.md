@@ -106,7 +106,26 @@ Links: [REST API](http://docs.marklogic.com/REST/POST/v1/transactions/*)
 - - - -
 <a name="mldb.configure">#</a> mldb.<b>configure</b>()
 
-Configures the database driver to access a particular database.
+Configures the database driver to access a particular database. You can supply a subset of all options and they will be merged with the defaults (shown below for convenience).
+
+```javascript
+var options = {
+  host: "localhost", port: 9090, adminport: 8002, 
+  ssl: false, auth: "digest", username: "admin",password: "admin", 
+  database: "mldbtest", 
+  searchoptions: {}, fastthreads: 10, fastparts: 100
+};
+var db = new mldb();
+db.configure(options);
+```
+
+```javascript
+var options = {
+  port: 5073
+};
+var db = new mldb();
+db.configure(options);
+```
 
 Links: [REST API](https://docs.marklogic.com/REST/POST/v1/rest-apis)
 
