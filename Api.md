@@ -134,6 +134,13 @@ Links: [REST API](https://docs.marklogic.com/REST/POST/v1/rest-apis)
 
 Creates a database with the options within this mldb instance. To set the options, call configure before you call create.
 
+```javascript
+var db = new mldb();
+db.create(function(result) {
+  console.log("Database created?: " + (!result.inError));
+});
+```
+
 Links: [REST API]()
 
 - - - - 
@@ -141,10 +148,21 @@ Links: [REST API]()
 
 Creates an instance of the database driver with the default (vanilla local server) configuration
 
+```javascript
+var db = new mldb();
+```
+
 - - - -
 <a name="mldb.delete">#</a> mldb.<b>delete</b>(docuri,callback_opt)
 
 Deletes the document with the provided URI from the database.
+
+```javascript
+var db = new mldb();
+db.delete("/docs/1",function(result) {
+  console.log("Document deleted?: " + (!result.inError));
+});
+```
 
 Links: [REST API](https://docs.marklogic.com/REST/DELETE/v1/documents)
 
@@ -153,12 +171,32 @@ Links: [REST API](https://docs.marklogic.com/REST/DELETE/v1/documents)
 
 Destroys this content database and REST API instance.
 
+```javascript
+var db = new mldb();
+db.destroy(function(result) {
+  console.log("Database and REST endpoint destroyed?: " + (!result.inError));
+});
+```
+
 Links: [REST API](https://docs.marklogic.com/REST/DELETE/v1/rest-apis/*)
 
 - - - -
 <a name="mldb.do">#</a> mldb.<b>do</b>(options_opt,content_opt,callback_opt)
 
 Performs the specified REST API call. This is a wrapper around the internal MLDB workings, so you get the benefits of all the authentication and connection maintenance being handled for you. This is intended for use by developers who need to execute their own custom resource handlers, or newly available REST API features before this driver has been updated.
+
+```javascript
+var db = new mldb(); // default options
+  
+var options = {
+  path: "/v1/search?q=squirrel&format=json",
+  method: "GET"
+};
+  
+db.do(options,function(result) {
+  console.log("Number of results: " + result.doc.total);
+});
+```
 
 Links: [REST API](https://docs.marklogic.com/REST/GET/v1/rest-apis)
 
