@@ -370,6 +370,8 @@ Links: [REST API](http://docs.marklogic.com/REST/POST/v1/transactions/*)
 
 Saves or updates a document. If no URI is specified, one is generated for you by using JavaScript's random number generator. Currently the props_opt JSON object only supports the collection parameter, and you can only specify one collection. This is in line with the REST API document POST call.
 
+__See [get()](#mldb.get) above__
+
 Links: [REST API](https://docs.marklogic.com/REST/PUT/v1/documents)
 
 - - - -
@@ -377,7 +379,7 @@ Links: [REST API](https://docs.marklogic.com/REST/PUT/v1/documents)
 
 Helper method to save a set of documents in a single call. Actually performs multiple REST API calls. Is FAST parallelisation aware.
 
-__See [fast()](#fast) above__
+__See [fast()](#mldb.fast) above__
 
 Links: [FAST mode](#mldb.fast)
 
@@ -386,6 +388,22 @@ Links: [FAST mode](#mldb.fast)
 
 Performs a free text search using the default built in grammar of MarkLogic. Returns a search result set.
 
+```javascript
+var db = new mldb(); // default options
+  
+// add three docs to the collection
+var col = {collection: "searchcol"};
+var uris = ["/search/1","/search/2","/search/3"];
+db.save({name:"first whippet"},uris[0],col,function(result) {
+db.save({name:"second squirrel"},uris[1],col,function(result) {
+db.save({name:"third wolf"},uris[2],col,function(result) {
+        
+// search
+db.search("squirrel",function(result) {
+  console.log("TEST: SEARCH results object: " + JSON.stringify(result));
+})})})});
+```
+
 Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search) | [Search Grammar](http://docs.marklogic.com/guide/search-dev/search-api#id_41745)
 
 - - - -
@@ -393,10 +411,51 @@ Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search) | [Search Gramma
 
 Sets the Winston Logger used by this database driver.
 
+```javascript
+
+var logger = new (winston.Logger)({
+  transports: [
+    new winston.transports.Console();
+  ],
+  exceptionHandlers: [
+    new winston.transports.Console(),
+    new winston.transports.File({ filename: 'logs/test.log' })
+  ]
+});
+
+var db = new mldb();
+db.setLogger(logger);
+
+db.save({name: "test json"},"/logger/1"); // now look at the console or logs/test.log
+```
+
 - - - -
 <a name="mldb.structuredSearch">#</a> mldb.<b>structuredSearch</b>(query_opt,options_opt,callback)
 
 Performs a structured search using the REST API.
+
+```javascript
+var db = new mldb(); // default options
+  
+// add three docs to the collection
+var col = {collection: "ssearchcol"};
+var query = {"query":
+  {"term-query":
+    {"text":
+      ["rhino"]
+    }
+  }
+};
+var uris = ["/ssearch/1","/ssearch/2","/ssearch/3"];
+db.save({name:"first elephant"},uris[0],col,function(result) {
+db.save({name:"second rhino"},uris[1],col,function(result) {
+db.save({name:"third penguin"},uris[2],col,function(result) {
+        
+// get docs in collection
+db.structuredSearch(query,function(result) {
+  console.log("TEST: STRUCTUREDSEARCH results object: " + JSON.stringify(result));
+})})})});
+```
 
 Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search) | [Structured Search](http://docs.marklogic.com/guide/search-dev/search-api#id_53458)
 
@@ -405,9 +464,13 @@ Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search) | [Structured Se
 
 Uses Adam Fowler's (Me!) subscribe custom REST API resource to subscribe a node (RESTful web service URL) to a geospatial search. Uses the Alerting Framework to send matching documents - as they arrive - to the nodeurl REST endpoint provided.
 
+__Not yet implemented__
+
 - - - -
 <a name="mldb.ubsubscribe">#</a> mldb.<b>unsubscribe</b>(nodeurl,callback_opt)
 
 Unsubscribes a nodeurl from all alerts. Uses Adam Fowler's (Me!) custom subscribe REST API resource and the Alerting framework.
+
+__Not yet implemented__
 
 - - - -
