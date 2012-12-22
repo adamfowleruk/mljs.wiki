@@ -205,6 +205,13 @@ Links: [REST API](https://docs.marklogic.com/REST/GET/v1/rest-apis)
 
 Checks whether this database exists AND has a REST API instance to access it.
 
+```javascript
+var db = new mldb();
+db.exists(function(result) {
+  console.log("DB exists?: " + result.exists);
+});
+```
+
 Links: [REST API]()
 
 - - - -
@@ -212,10 +219,30 @@ Links: [REST API]()
 
 Specifies that all subsequent requests should execute in fast (parallel) mode. Only applies to utility functions that perform multiple REST calls.
 
+__Not yet implemented__
+
+```javascript
+var db = new mldb();
+db.fast(function (result) {
+  var jsonArr = [{title: "first"},{title: "second"}];
+  var uriArr = ["/docs/1","/docs/2"];
+  db.saveAll(jsonArr,uriArr,function(result) {
+    console.log("All documents added in parallel");
+  });
+});
+```
+
 - - - -
 <a name="mldb.get">#</a> mldb.<b>get</b>(docuri,callback_opt)
 
 Fetches the document at the specified URI.
+
+```javascript
+var db = new mldb();
+db.get("/docs/1", function(result) {
+  console.log("Doc JSON content: " + JSON.stringify(result.doc));
+});
+```
 
 Links: [REST API](https://docs.marklogic.com/REST/GET/v1/documents)
 
@@ -223,6 +250,8 @@ Links: [REST API](https://docs.marklogic.com/REST/GET/v1/documents)
 <a name="mldb.ingestcsv">#</a> mldb.<b>ingestcsv</b>(csvdata,docid_opt,callback_opt)
 
 Ingests a CSV file, chunking if necessary. This function is FAST parallelisation aware.
+
+__Not yet implemented__
 
 Links: [FAST mode](#mldb.fast)
 
