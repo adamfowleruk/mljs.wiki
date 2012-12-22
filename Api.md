@@ -260,6 +260,23 @@ Links: [FAST mode](#mldb.fast)
 
 Performs a simple key-value search. Useful if you want a list of documents (typically JSON) with keys that match a particular value. Useful if you have, for example, categories.
 
+```javascript
+var db = new mldb(); // default options
+db.setLogger(logger);
+  
+// add three docs to the collection
+var col = {collection: "kvcol"};
+var uris = ["/kv/1","/kv/2","/kv/3"];
+db.save({name:"first whippet"},uris[0],col,function(result) {
+db.save({name:"second squirrel"},uris[1],col,function(result) {
+db.save({name:"third wolf"},uris[2],col,function(result) {
+
+// search for name's value
+db.keyvalue("name","third wolf",function(result) {
+  console.log("TEST: KEYVALUE results object: " + JSON.stringify(result));
+})})})});
+```
+
 Links: [REST API](https://docs.marklogic.com/REST/GET/v1/keyvalue)
 
 - - - -
