@@ -302,7 +302,7 @@ Links: [REST API](https://docs.marklogic.com/REST/PUT/v1/documents)
 
 Helper method to save a set of documents in a single call. Actually performs multiple REST API calls. Is FAST parallelisation aware.
 
---See [fast()](#fast) above--
+__See [fast()](#fast) above__
 
 Links: [FAST mode](#mldb.fast)
 
