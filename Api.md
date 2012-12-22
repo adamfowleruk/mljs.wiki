@@ -262,7 +262,6 @@ Performs a simple key-value search. Useful if you want a list of documents (typi
 
 ```javascript
 var db = new mldb(); // default options
-db.setLogger(logger);
   
 // add three docs to the collection
 var col = {collection: "kvcol"};
@@ -271,7 +270,7 @@ db.save({name:"first whippet"},uris[0],col,function(result) {
 db.save({name:"second squirrel"},uris[1],col,function(result) {
 db.save({name:"third wolf"},uris[2],col,function(result) {
 
-// search for name's value
+// search for name's value (exact match)
 db.keyvalue("name","third wolf",function(result) {
   console.log("TEST: KEYVALUE results object: " + JSON.stringify(result));
 })})})});
@@ -284,6 +283,20 @@ Links: [REST API](https://docs.marklogic.com/REST/GET/v1/keyvalue)
 
 Returns all documents as a search api result set within a particular directory.
 
+```javascript
+var db = new mldb();
+var col = {collection: "testcol"};
+var uris = ["/dir/1","/dir/2","/dir/3"];
+db.save({name:"first"},uris[0],col,function(result) {
+db.save({name:"second"},uris[1],col,function(result) {
+db.save({name:"third"},uris[2],col,function(result) {
+
+// get docs in directory
+db.list("/dir",function(result) {
+  console.log("TEST: list() results object: " + JSON.stringify(result));
+})})})});
+```
+
 Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search)
 
 - - - -
@@ -291,12 +304,37 @@ Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search)
 
 Utility method. Merges the specified JSON with the document at the specified URI. Currently performs a get followed by a save.
 
+```javascript
+var db = new mldb();
+var col = {collection: "mergecol"};
+var uris = ["/merge/1"];
+var json1 = {name: "first whippet"};
+var json2 = {weight: "120lbs"};
+db.save(json1,uris[0],col,function(result) {
+
+// merge the weight into the same document as name 
+db.merge(json2,uris[0],function(result) {
+db.get(uris[0],function(result) {
+  console.log("TEST: MERGE: merged doc: " + JSON.stringify(result.doc));
+})})});
+```
+
 Links: [mldb.get](#mldb.get) | [mldb.save](#mldb.save)
 
 - - - -
 <a name="mldb.metadata">#</a> mldb.<b>metadata</b>(docuri,callback_opt)
 
-Returns all of a document's metadata. Includes all properties, collections, permissions, quality.
+Returns all of a document's metadata. Includes all properties, collections, permissions, quality. Uses same mechanism as get().
+
+```javascript
+var db = new mldb(); // default options
+var uri = "/meta/1";
+db.save({from: "test", to: "all", body: "wibble"},uri, {collection: "metatest"},function(result) {
+// now fetch it's metadata (properties, collections, permissions)
+db.metadata(uri, function(result) {
+  console.log("TEST: METADATA: " + JSON.stringify(result));
+})});
+```
 
 Links: [REST API](https://docs.marklogic.com/REST/GET/v1/documents)
 
@@ -304,6 +342,26 @@ Links: [REST API](https://docs.marklogic.com/REST/GET/v1/documents)
 <a name="mldb.rollback">#</a> mldb.<b>rollback</b>(callback)
 
 Abandons a currently open transaction.
+
+```javascript
+var db = new mldb(); // default options
+  
+db.begin(function(result) {
+var txid = result.txid;
+
+// now create doc
+var uri = "/trans/rollback/5";
+var json = {title: "Transaction commit test doc"};
+db.save(json,uri,function(result) {
+      
+// now abandon transaction
+db.rollback(function(result) {
+      
+// see if the document doesn't exist (i.e. the transaction has been abandoned)
+db.get(uri, function(result) {
+  console.log("Document exists?: " + !result.inError);
+})})})});
+```
 
 Links: [REST API](http://docs.marklogic.com/REST/POST/v1/transactions/*)
 
