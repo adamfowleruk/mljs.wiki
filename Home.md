@@ -4,7 +4,7 @@ Welcome to the mldb wiki!
  - Also, as this is a new project, please consult [the latest status readme](https://github.com/adamfowleruk/mldb/blob/master/progress.md) on what has been tested
  - To avoid event driven programming { braces hell } please [read the style sample](https://github.com/adamfowleruk/mldb/blob/master/samples/001-code-style.js) for hints and tips
  - You can also read the [Design document](https://github.com/adamfowleruk/mldb/wiki/Design)
- - Or see the [Applications developed with mldb]
+ - Or see the [[Applications developed with mldb]]
 
 ## Installation
 
