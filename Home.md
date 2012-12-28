@@ -13,16 +13,16 @@ Welcome to the mldb wiki!
 ## Basic use to save a document, then fetch it again:-
 
 ```javascript
-  var mldb = require("../../mldb");
+  var mldb = require("mldb");
   var db = new mldb(); // default options
   db.save({from: "test", to: "all", body: "wibble"},"/messages/1", {collection: "messages"},function(result) {
     // now fetch it
     db.get("/messages/1", function(result) {
       // now print it
-      logger.debug("****** Doc content: " + JSON.stringify(result.doc));
+      console.log("Doc content: " + JSON.stringify(result.doc));
       // now delete it
       db.delete("/messages/1", function(result) {
-        logger.debug("****** Doc deleted");
+        Console.log("Doc deleted");
       });
     });
   });
