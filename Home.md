@@ -22,7 +22,7 @@ Welcome to the mldb wiki!
       console.log("Doc content: " + JSON.stringify(result.doc));
       // now delete it
       db.delete("/messages/1", function(result) {
-        Console.log("Doc deleted");
+        console.log("Doc deleted");
       });
     });
   });
