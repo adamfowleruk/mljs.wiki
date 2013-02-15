@@ -32,7 +32,9 @@ Any variable with _opt in the name is optional. You can either not provide a val
  - <a href="#mldb.list">mldb.list</a> - Fetch documents in a directory
  - <a href="#mldb.keyvalue">mldb.keyvalue</a> - Fetch document by value (key, element, attribute)
  - <a href="#mldb.search">mldb.search</a> - Plain text query using default grammar
+ - <a href="#mldb.searchCollection">mldb.searchCollection</a> - Plain text query using default grammar, against the specified collection(s) (comma separated)
  - <a href="#mldb.structuredSearch">mldb.structuredSearch</a> - Perform structured search
+ - <a href="#mldb.saveSearchOptions">mldb.saveSearchOptions</a> - Persist options document used by structured search
 
 <b>ACID Transactions</b>
  - <a href="#mldb.begin">mldb.beginTransaction</a> (aka mldb.begin) - Start transaction
@@ -40,9 +42,15 @@ Any variable with _opt in the name is optional. You can either not provide a val
  - <a href="#mldb.rollback">mldb.rollbackTransaction</a> (aka mldb.rollback) - Abandon transaction
 
 <b>REST API Extensions</b>
+ - <a href="#mldb.saveBasicSearch">mldb.saveBasicSearch</a> - saves a text query as a document to the server for later reference, e.g. by an alert
+ - <a href="#mldb.saveCollectionSearch">mldb.saveCollectionSearch</a> - saves a collection query as a document to the server for later reference, e.g. by an alert
+ - <a href="#mldb.saveGeoNearSearch">mldb.saveGeoNearSearch</a> - saves a GeoSpatial near query (lon, lat, and radius in miles) to a document for later reference, e.g. by an alert
+ - <a href="#mldb.saveExistingSearch">mldb.saveExistingSearch</a> - saves an existing search document copy to the specified URI so it can be referenced later, e.g. by an alert
  - <a href="#mldb.do">mldb.do</a> - Perform your own REST API call using mldb's helpers (E.g. new function, or your own extension)
- - <a href="#mldb.subscribe">mldb.subscribe</a> - subscribe to geospatial alert
- - <a href="#mldb.unsubscribe">mldb.unsubscribe</a> - unsubscribe to geospatial alert
+ - <a href="#mldb.subscribe">mldb.subscribe</a> - subscribe to an alert
+ - <a href="#mldb.unsubscribe">mldb.unsubscribe</a> - unsubscribe to an alert
+ - <a href="#mldb.unsubscribeAndDelete">mldb.unsubscribeAndDelete</a> - unsubscribe to an alert, and delete the search document to which it refers
+ - <a href="#mldb.deleteSavedSearch">mldb.deleteSavedSearch</a> - deletes a saved search document
 
 <b>Utility functions</b>
  - <a href="#mldb.ingestcsv">mldb.ingestcsv</a> - Ingest a CSV file (FAST aware)
@@ -400,6 +408,29 @@ db.save({name:"third wolf"},uris[2],col,function(result) {
         
 // search
 db.search("squirrel",function(result) {
+  console.log("TEST: SEARCH results object: " + JSON.stringify(result));
+})})})});
+```
+
+Links: [REST API](http://docs.marklogic.com/REST/GET/v1/search) | [Search Grammar](http://docs.marklogic.com/guide/search-dev/search-api#id_41745)
+
+- - - -
+<a name="mldb.searchCollection">#</a> mldb.<b>searchCollection</b>(collection_opt,query_opt,options_opt,callback)
+
+Performs a free text search using the default built in grammar of MarkLogic. Restricts results to the given collection(s). Returns a search result set. Collection is a comma delimited string.
+
+```javascript
+var db = new mldb(); // default options
+  
+// add three docs to the collection
+var col = {collection: "searchcol"};
+var uris = ["/search/1","/search/2","/search/3"];
+db.save({name:"first whippet"},uris[0],col,function(result) {
+db.save({name:"second squirrel"},uris[1],col,function(result) {
+db.save({name:"third wolf"},uris[2],col,function(result) {
+        
+// search
+db.searchCollection("searchcol","squirrel",function(result) {
   console.log("TEST: SEARCH results object: " + JSON.stringify(result));
 })})})});
 ```
