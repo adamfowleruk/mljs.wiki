@@ -391,6 +391,13 @@ __See [fast()](#mldb.fast) above__
 
 Links: [FAST mode](#mldb.fast)
 
+- - - - 
+<a name="mldb.saveSearchOptions">#</a> mldb.<b>saveSearchOptions</b>(name,searchoptions,callback_opt)
+
+Persists a search options JSON object with the specified name. This can be referred to in any of the search methods (the options_opt variable) to control the results of a search operation.
+
+Links:  [REST API](https://docs.marklogic.com/REST/PUT/v1/config/query/*) 
+
 - - - -
 <a name="mldb.search">#</a> mldb.<b>search</b>(query_opt,options_opt,callback)
 
