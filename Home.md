@@ -7,6 +7,12 @@ Welcome to the mldb wiki!
  - You can also read the [Design document](https://github.com/adamfowleruk/mldb/wiki/Design)
  - Or see the [[Applications developed with mldb]]
 
+## MarkLogic World Apr 2013 release update!
+
+To celebrate my lightning talk session at MarkLogic World on Tue 8th April 2013 I've updated MLDB to include support for in browser, in addition to the default in Node.JS, execution! You can read more about this in:
+ - [Deploying MLDB](https://github.com/adamfowleruk/mldb/wiki/Deploying-MLDB)
+ - [Browser Widgets](https://github.com/adamfowleruk/mldb/wiki/Browser-Widgets)
+
 ## Installation
 
 `npm install mldb`
