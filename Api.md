@@ -2,12 +2,17 @@
 
 ##API Documentation
 
-Below are all the functions available in the public API. Private API and internal methods are not covered. See the raw JS files for code comments on these.
+Below are all the functions available in the public API. Private API and internal methods are not covered. See the raw JS files for code comments on these. For details on the Browser Widget UI libraries, see the <a href="Widget-Api">Widget Api</a> page.
 
 ##Conventions used in this document
 Any variable with _opt in the name is optional. You can either not provide a value or provide undefined. mldb will introspect other variables to correctly deduce the required function. E.g. if no docuri_opt provided by callback_opt should be - if docuri_opt is a function, mldb correctly sets callback_opt to this.
 
 ##Function categories
+
+<b>Global functions</b>
+ - <a href="#textToXML">textToXML</a> - Converts an escaped string to an XMLDocument.
+ - <a href="#xmlToJson">xmlToJson</a> - Converts an XMLDocument to a JSON object, with a flat structure. 
+ - <a href="#xmlToJsonStrict">xmlToJsonStrict</a> - Converts and XMLDocument to a JSON object, preserving the exact document structure.
 
 <b>Driver configuration</b>
  - <a href="#mldb.init">mldb Constructor</a> - Basic constructor. Sets initial default configuration
@@ -56,7 +61,48 @@ Any variable with _opt in the name is optional. You can either not provide a val
  - <a href="#mldb.ingestcsv">mldb.ingestcsv</a> - Ingest a CSV file (FAST aware)
  - <a href="#mldb.fast">mldb.fast</a> - Wrap functions so they execute in parallel (see each function's docs)
 
-##Alphabetical function list
+##Alphabetical function list for global functions
+
+<a name="textToXML">#</a> window.<b>textToXML</b>(text)
+
+Converts an escaped JSON string to an XMLDocument. Uses the Browser's built in parser.
+
+```javascript
+var xmlString = "<mydoc reference='Grades'><class>Biology \n 101\t   </class><year>2014</year></mydoc>";
+var xmlDoc = textToXML(xmlString);
+var jsonDoc = xmlToJson(xmlDoc);
+console.log(JSON.stringify(jsonDoc));
+// prints: {mydoc: {reference: "Grades",class: "Biology 101",year: "2014"}}
+```
+
+- - - -
+<a name="xmlToJson">#</a> window.<b>xmlToJson</b>(text)
+
+Converts an XMLDocument instance to a JSON object. Merges adjacent text. Sets object value to text if it only contains text. Trims whitespace. Strips namespace from objects. Uses a flat structure, rather than an @prefix for attributes. Not safe to use if an attribute and element under the same node can have the same name, or if multiple elements have the same name with different namespaces. Used internally to convert MarkLogic error messages (which are XML by default, as per a server setting).
+
+```javascript
+var xmlString = "<mydoc reference='Grades'><class>Biology \n 101\t   </class><year>2014</year></mydoc>";
+var xmlDoc = textToXML(xmlString);
+var jsonDoc = xmlToJson(xmlDoc);
+console.log(JSON.stringify(jsonDoc));
+// prints: {mydoc: {reference: "Grades",class: "Biology 101",year: "2014"}}
+```
+
+- - - -
+<a name="xmlToJsonStrict">#</a> window.<b>xmlToJsonStrict</b>(text)
+
+Converts an escaped JSON string to an XMLDocument. Uses the Browser's built in parser.
+
+```javascript
+var xmlString = "<ns:mydoc xmlns:ns="http://somens.com/ns1" reference='Grades'><ns:class>Biology \n 101\t   </ns:class><ns:year>2014</ns:year></ns:mydoc>";
+var xmlDoc = textToXML(xmlString);
+var jsonDoc = xmlToJsonStrict(xmlDoc);
+console.log(JSON.stringify(jsonDoc));
+// prints: {"ns:mydoc": {"@attributes": {reference: "Grades"},"ns:class": "#text": [ "Biology \n"," 101\t   "],"ns:year": "2014"}}
+```
+
+- - - -
+##Alphabetical function list for MLDB
 
 <a name="mldb.begin">#</a> mldb.<b>begin</b>(name_opt,callback)
 
@@ -241,9 +287,9 @@ db.fast(function (result) {
 ```
 
 - - - -
-<a name="mldb.get">#</a> mldb.<b>get</b>(docuri,callback_opt)
+<a name="mldb.get">#</a> mldb.<b>get</b>(docuri,options_opt,callback_opt)
 
-Fetches the document at the specified URI.
+Fetches the document at the specified URI. options_opt may be a JSON object containing the key transform which is passed as the transform parameter to the /v1/documents REST endpoint.
 
 ```javascript
 var db = new mldb();
@@ -399,9 +445,9 @@ Persists a search options JSON object with the specified name. This can be refer
 Links:  [REST API](https://docs.marklogic.com/REST/PUT/v1/config/query/*) 
 
 - - - -
-<a name="mldb.search">#</a> mldb.<b>search</b>(query_opt,options_opt,callback)
+<a name="mldb.search">#</a> mldb.<b>search</b>(query_opt,options_opt,start_opt,sprops_opt,callback)
 
-Performs a free text search using the default built in grammar of MarkLogic. Returns a search result set.
+Performs a free text search using the default built in grammar of MarkLogic. Returns a search result set. start_opt is a numeric containing the first id (1 based) of the first document in order to return as part of the result set (page). sprops_opt is a JSON object containing either a directory or collection parameter, or both, to be passed as parameters to the /v1/search REST endpoint.
 
 ```javascript
 var db = new mldb(); // default options
@@ -510,5 +556,26 @@ __Not yet implemented__
 Unsubscribes a nodeurl from all alerts. Uses Adam Fowler's (Me!) custom subscribe REST API resource and the Alerting framework.
 
 __Not yet implemented__
+
+- - - -
+<a name="mldb.values">#</a> mldb.<b>values</b>(query,tuplesname,optionsname,callback_opt)
+
+Calls the /v1/values endpoint in order to lookup 2-way range index co-occurences (tested) or lexicon values (untested). Requires search options to have been previously saved. The specified tuple name must exist within those search options.
+
+```javascript
+var db = new mldb(); // default options
+var query = {
+  query: {
+    "collection-query": {
+      "uri": ["movies"]
+    }
+  }
+};
+db.values(query,"movie-year-tuple","movie-search-options",function(result) {
+  db.logger.debug("Movies Year Co-occurence JSON: " + stringify(result.doc));
+});
+```
+
+Links: [REST API](http://docs.marklogic.com/REST/GET/v1/values/*) 
 
 - - - -

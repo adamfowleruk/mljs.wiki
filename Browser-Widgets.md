@@ -2,6 +2,8 @@ I've recently added a few widgets to showcase MLDB's new in-browser support. The
 
 # General design principles
 
+This is a design overview document for the Browser UI Widget Api. For details on that Api please see the <a href="Widget-Api">Widget API</a> page.
+
 ## JavaScript
 
 I've made MLDB's in browser support be transparent to the developer. For communication mldb will detect the presence of a jQuery or prototype.js library. If neither exists, it will default to the browser's XmlHttpRequest implementation. MLDB will warn you in the javascript console if you've forgotten to include the relevant wrapper js file. (I separated them out so you wouldn't have to have the code for every single one loaded all the time - I may change this in the future.)
