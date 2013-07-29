@@ -1,6 +1,7 @@
 Welcome to the mldb wiki!
 
  - Wondering why bother? Read the [[Why Do I Care?]] page
+ - If you're wondering how MLJS compares to the Visualisation Widgets, read [MLJS Versus...](https://github.com/adamfowleruk/mldb/wiki/MLJS-Versus)
  - Please read [the API documentation](https://github.com/adamfowleruk/mldb/wiki/Api) for all samples and functions available
  - Also, as this is a new project, please consult [the latest status readme](https://github.com/adamfowleruk/mldb/blob/master/progress.md) on what has been tested
  - To avoid event driven programming { braces hell } please [read the style sample](https://github.com/adamfowleruk/mldb/blob/master/samples/001-code-style.js) for hints and tips
