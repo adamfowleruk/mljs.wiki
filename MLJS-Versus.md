@@ -9,12 +9,12 @@ Examples include customising how things are displayed - this requires XSLT, and 
 
 | Feature | MLJS | Visualisation Widgets |
 |---|---|---|
-| * Core API | ... | ... |
+| **Core API** | **...** | **...** |
 | - Works in WebApp in a MarkLogic REST App | Yes | Yes |
 | - Works in WebApp outside of MarkLogic | No, yet | Yes, via Proxy |
 | - Works in NodeJS | Yes | No |
 | - Wraps REST communication complexity (E.g. authentication) | Yes | ? |
-| * Widgets | ... | ... |
+| **Widgets** | **...** | **...** |
 | - Security/Login | Relies on Roxy or wrapper app for this | ??? |
 | - Search Bar, Paging, Sorting, Facets, Results widgets | Yes | Yes |
 | - Search Context object to link widgets to one search | Yes | Yes |
@@ -28,16 +28,16 @@ Examples include customising how things are displayed - this requires XSLT, and 
 | - Mapping widget | No, yet | Yes, with heatmaps, point clustering and polygon creation |
 | - Generic Document View page | No | Yes, via XSLT |
 | - Shadow Queries (Selecting a chart value updates other widgets, but not itself, thus preserving all selectable options) | No (Will instead implement a setUpdateAfterSelect(false) method) | Yes |
-| * Tools | ... | ... |
+| **Tools** | **...** | **...** |
 | - Wizard driven app builder | No | Yes, the Application Builder |
 | - App deploy tool | No, relies on Roxy | Yes, the Application Builder |
-| * Architecture | ... | ... |
+| **Architecture** | **...** | **...** |
 | - Design Target | NodeJS and Browser apps requiring all ML functionality | Browser search applications only |
 | - Technologies required to customise | HTML, JavaScript only | HTML, JavaScript, XQuery/XSLT |
 | - ML 7 Semantic widgets | Yes - SPARQL query builder, entity list, entity facts | No |
 | - Dependencies | HighCharts for charting, none otherwise | HighCharts and jQuery 1.7.1, with jQuery UI 1.8, Heatmap.js, Mxn.js, Google Maps |
 | - Layout support | External, use HTML and CSS | Internal, use HTML, CSS, XSLT |
-| * Extensibility | ... | ... |
+| **Extensibility** | **...** | **...** |
 | - Core API supported | create, destroy, exists for DB and REST endpoint, save, delete, get, search (various), sparql, saveGraph, deleteGraph, updateGraph, do() generic wrapper for extensibility | search only |
 | - Core extensions | Yes, via do() method, wraps all communication | No, communicator object is internal only and not exposed for general use |
 | - Widget extensions | Yes, just use core mljs.js file as base | Yes, via ML.createWidget | 
