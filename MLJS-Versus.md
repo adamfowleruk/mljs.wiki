@@ -38,6 +38,7 @@ Examples include customising how things are displayed - this requires XSLT, and 
 | - Dependencies | HighCharts for charting, none otherwise | HighCharts and jQuery 1.7.1, with jQuery UI 1.8, Heatmap.js, Mxn.js, Google Maps |
 | - Layout support | External, use HTML and CSS | Internal, use HTML, CSS, XSLT |
 | **Extensibility** | **...** | **...** |
-| - Core API supported | create, destroy, exists for DB and REST endpoint, save, delete, get, search (various), sparql, saveGraph, deleteGraph, updateGraph, do() generic wrapper for extensibility | search only |
+| - Core API supported | create, destroy, exists for DB and REST endpoint, save, delete, get, search (various), sparql, saveGraph, deleteGraph, mergeGraph, (get)graph, metadata, merge (JSON), search option saving/fetching, values (for cooccurence), subcollections, being/commit/rollback transaction, custom extensions, search query builder helper, search options builder helper, generic event publish/subscribe, search context object | search only |
+| Controllers per page | Unlimited, configured via calling searchcontext.register() on new widgets, anywhere in the page | Within specified parent container of page, configured by physical placement within parent div |
 | - Core extensions | Yes, via do() method, wraps all communication | No, communicator object is internal only and not exposed for general use |
 | - Widget extensions | Yes, just use core mljs.js file as base | Yes, via ML.createWidget | 
