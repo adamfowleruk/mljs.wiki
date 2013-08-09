@@ -21,7 +21,7 @@ Examples include customising how things are displayed - this requires XSLT, and 
 | - Suggestions as you type | Not yet | Yes in search bar, if configured |
 | - Chart support for aggregations (facet values) | Yes | Yes |
 | - Chart support for in document values | Yes | No |
-| - Charts supported | All HighCharts, multi axes, multi series (Tested Line, Spline, Bar, Stacked Bar, Column, Stacked Column, Area, Stacked Area, Pie | Pie, Line, Column, Bar only, single series, single axis |
+| - Charts supported | All HighCharts, multi axes, multi series (Tested Line, Spline, Bar, Stacked Bar, Column, Stacked Column, Area, Stacked Area, Pie) | Pie, Line, Column, Bar only, single series, single axis |
 | - Charts navigable? (Affects facets) | Not yet | Yes (also see shadow queries, below) |
 | - Co-occurence widget | Yes | No |
 | - File Upload Widget | Yes, with Security | No |
@@ -33,6 +33,7 @@ Examples include customising how things are displayed - this requires XSLT, and 
 | **Tools** | **...** | **...** |
 | - Wizard driven app builder | No | Yes, the Application Builder |
 | - App deploy tool | No, relies on Roxy | Yes, the Application Builder |
+| - Install into own app script | Yes, downloads latest MLJS and copies to your own webapp/Roxy app folder (mljsme.sh) | No, manual download and install |
 | **Architecture** | **...** | **...** |
 | - Design Target | NodeJS and Browser apps requiring all ML functionality | Browser search applications only |
 | - Technologies required to customise | HTML, JavaScript only | HTML, JavaScript, XQuery/XSLT |
