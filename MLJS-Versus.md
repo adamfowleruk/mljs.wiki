@@ -18,14 +18,14 @@ Examples include customising how things are displayed - this requires XSLT, and 
 | - Security/Login | Relies on Roxy or wrapper app for this | ??? |
 | - Search Bar, Paging, Sorting, Facets, Results widgets | Yes | Yes |
 | - Search Context object to link widgets to one search | Yes | Yes |
-| - Chart support for aggregations | No, yet | Yes |
+| - Chart support for aggregations | Yes | Yes |
 | - Chart support for in document values | Yes | No |
-| - Charts supported | All HighCharts, multi axes, multi series | Pie, Line, Column, scatter only, single series, single axis |
+| - Charts supported | All HighCharts, multi axes, multi series (Tested Line, Spline, Bar, Stacked Bar, Column, Stacked Column, Area, Stacked Area, Pie | Pie, Line, Column, Bar only, single series, single axis |
 | - Co-occurence widget | Yes | No |
 | - File Upload Widget | Yes, with Security | No |
 | - XHTML security markings widget| Yes, with Doc properties and triple extraction | No |
 | - Tabular Widget | Yes, Google Kratu | No |
-| - Mapping widget | No, yet | Yes, with heatmaps, point clustering and polygon creation |
+| - Mapping widget | Not yet | Yes, with heatmaps, point clustering and polygon creation |
 | - Generic Document View page | No | Yes, via XSLT |
 | - Shadow Queries (Selecting a chart value updates other widgets, but not itself, thus preserving all selectable options) | No (Will instead implement a setUpdateAfterSelect(false) method) | Yes |
 | **Tools** | **...** | **...** |
@@ -36,9 +36,10 @@ Examples include customising how things are displayed - this requires XSLT, and 
 | - Technologies required to customise | HTML, JavaScript only | HTML, JavaScript, XQuery/XSLT |
 | - ML 7 Semantic widgets | Yes - SPARQL query builder, entity list, entity facts | No |
 | - Dependencies | HighCharts for charting, none otherwise | HighCharts and jQuery 1.7.1, with jQuery UI 1.8, Heatmap.js, Mxn.js, Google Maps |
-| - Layout support | External, use HTML and CSS | Internal, use HTML, CSS, XSLT |
+| - Optional library support | Google Kratu, 960.js layout class support | None |
+| - Layout support | External (manage in html code), use HTML and CSS | Internal (define layout in Application Builder, or search context linking via parent html element), use HTML, CSS, XSLT |
 | **Extensibility** | **...** | **...** |
-| - Core API supported | create, destroy, exists for DB and REST endpoint, save, delete, get, search (various), sparql, saveGraph, deleteGraph, mergeGraph, (get)graph, metadata, merge (JSON), search option saving/fetching, values (for cooccurence), subcollections, being/commit/rollback transaction, custom extensions, search query builder helper, search options builder helper, generic event publish/subscribe, search context object | search only |
-| Controllers per page | Unlimited, configured via calling searchcontext.register() on new widgets, anywhere in the page | Within specified parent container of page, configured by physical placement within parent div |
+| - Core API supported | create, destroy, exists for DB and REST endpoint, save, delete, get, search (various), sparql, saveGraph, deleteGraph, mergeGraph, (get)graph, metadata, merge (JSON), search option saving/fetching, values (for cooccurence), subcollections, being/commit/rollback transaction, custom extensions, search query builder helper, search options builder helper, generic event publish/subscribe, search context object, index missing reporting for installed search options | search, get only |
+| Controllers per page | Unlimited, configured via calling searchcontext.register() on new widgets, anywhere in the page | Within specified parent container of page, configured by physical placement within parent div. Normally single controller per page (Singleton pattern) |
 | - Core extensions | Yes, via do() method, wraps all communication | No, communicator object is internal only and not exposed for general use |
-| - Widget extensions | Yes, just use core mljs.js file as base | Yes, via ML.createWidget | 
+| - Widget extensions | Yes, just use core mljs.js file, widgets css as base | Yes, via ML.createWidget | 
