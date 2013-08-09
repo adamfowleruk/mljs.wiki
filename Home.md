@@ -11,7 +11,7 @@ Welcome to the mldb wiki!
 ## MarkLogic World Apr 2013 (V 0.6) release update!
 
 To celebrate my lightning talk session at MarkLogic World on Tue 8th April 2013 I've updated MLDB to include support for in browser, in addition to the default in Node.JS, execution! You can read more about this in:
- - [Deploying MLDB](https://github.com/adamfowleruk/mldb/wiki/Deploying-MLDB)
+ - [Deploying MLJS](https://github.com/adamfowleruk/mldb/wiki/Deploying-MLJS)
  - [Browser Widgets](https://github.com/adamfowleruk/mldb/wiki/Browser-Widgets)
 
 ## Installation
