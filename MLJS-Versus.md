@@ -11,16 +11,18 @@ Examples include customising how things are displayed - this requires XSLT, and 
 |---|---|---|
 | **Core API** | **...** | **...** |
 | - Works in WebApp in a MarkLogic REST App | Yes | Yes |
-| - Works in WebApp outside of MarkLogic | No, yet | Yes, via Proxy |
+| - Works in WebApp outside of MarkLogic | Not yet (Aim to support W3C CORS API, so no proxying required) | Yes, via Proxy on app server |
 | - Works in NodeJS | Yes | No |
-| - Wraps REST communication complexity (E.g. authentication) | Yes | ? |
+| - Wraps REST communication complexity (E.g. authentication) | Yes | No, directly invokes jQuery AJAX support for each search method in controller (not a multi layered API) |
 | **Widgets** | **...** | **...** |
-| - Security/Login | Relies on Roxy or wrapper app for this | ??? |
+| - Security/Login | Relies on Roxy or wrapper app for this (browser context) | None, relies on Browser context |
 | - Search Bar, Paging, Sorting, Facets, Results widgets | Yes | Yes |
 | - Search Context object to link widgets to one search | Yes | Yes |
-| - Chart support for aggregations | Yes | Yes |
+| - Suggestions as you type | Not yet | Yes in search bar, if configured |
+| - Chart support for aggregations (facet values) | Yes | Yes |
 | - Chart support for in document values | Yes | No |
 | - Charts supported | All HighCharts, multi axes, multi series (Tested Line, Spline, Bar, Stacked Bar, Column, Stacked Column, Area, Stacked Area, Pie | Pie, Line, Column, Bar only, single series, single axis |
+| - Charts navigable? (Affects facets) | Not yet | Yes (also see shadow queries, below) |
 | - Co-occurence widget | Yes | No |
 | - File Upload Widget | Yes, with Security | No |
 | - XHTML security markings widget| Yes, with Doc properties and triple extraction | No |
