@@ -30,13 +30,15 @@ Examples include customising how things are displayed - this requires XSLT, and 
 | - Mapping widget | Not yet | Yes, with heatmaps, point clustering and polygon creation |
 | - Generic Document View page | No | Yes, via XSLT |
 | - Shadow Queries (Selecting a chart value updates other widgets, but not itself, thus preserving all selectable options) | No (Will instead implement a setUpdateAfterSelect(false) method) | Yes |
+| - OOTB Result Rendering | Yes (XHTML XML, Any XML, Any JSON, plain text, snippets) | Yes (XML only with snippeting? Treats all results like this no matter source document type.)
+| - User dashboarding widget | Not yet | No, configurable by admin only in Application Builder |
 | **Tools** | **...** | **...** |
 | - Wizard driven app builder | No | Yes, the Application Builder |
 | - App deploy tool | No, relies on Roxy | Yes, the Application Builder |
-| - Install into own app script | Yes, downloads latest MLJS and copies to your own webapp/Roxy app folder (mljsme.sh) | No, manual download and install |
+| - API Installation Script | Yes, downloads latest MLJS and copies to your own webapp/Roxy app folder (mljsme.sh) | No, manual download and install |
 | **Architecture** | **...** | **...** |
 | - Design Target | NodeJS and Browser apps requiring all ML functionality | Browser search applications only |
-| - Technologies required to customise | HTML, JavaScript only | HTML, JavaScript, XQuery/XSLT |
+| - Technologies required to customise | HTML, CSS, JavaScript only | HTML, CSS, JavaScript, XQuery/XSLT, jQuery knowledge required |
 | - ML 7 Semantic widgets | Yes - SPARQL query builder, entity list, entity facts | No |
 | - Dependencies | HighCharts for charting, none otherwise | HighCharts and jQuery 1.7.1, with jQuery UI 1.8, Heatmap.js, Mxn.js, Google Maps |
 | - Optional library support | Google Kratu, 960.js layout class support | None |
