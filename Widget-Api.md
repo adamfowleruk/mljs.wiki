@@ -2,6 +2,32 @@
 
 ##Widget API 
 
+This document has been replaced by the [Core API](http://adamfowleruk.github.io/mljs/apidocs/core/index.html) page and the [Browser API](http://adamfowleruk.github.io/mljs/apidocs/widgets/index.html) page on github.io.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 This page describes the features present in the browser JavaScript Widget libraries built on top of the <a href="Api">Core MLDB API</a>.
 
 ##Conventions used in this document
