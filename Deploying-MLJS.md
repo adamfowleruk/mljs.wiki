@@ -1,5 +1,9 @@
 MLJS was originally designed to execute within a Node.JS server environment. Since this first version (0.2 and 0.4) in Dec 2012 and Feb 2013 I have added (in 0.6 in Apr 13) in-browser execution support too.
 
+## Installation
+
+The rest of this document describes how MLJS can be deployed. For installation instructions please see [the tutorials list](http://adamfowleruk.github.io/mljs/apidocs/core/tutorial-all.html) on github.io.
+
 ## Node.JS execution
 
 MLDB was originally developed as an event driven REST server wrapper for Node.JS applications. The idea being I wanted to create a server process to act as a Jabber IM client bot. As a user of IM I befriended this bot and sent it messages to execute searches and receive the results in an IM message.
