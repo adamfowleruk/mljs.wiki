@@ -8,6 +8,10 @@ Welcome to the mldb wiki!
  - You can also read the [Design document](https://github.com/adamfowleruk/mldb/wiki/Design)
  - Or see the [[Applications developed with mljs]]
 
+## Where to start?
+
+Best to [Install the MLJS Samples web application](http://adamfowleruk.github.io/mljs/apidocs/core/tutorial-013-browser-samples-app.html) in MarkLogic and browse what is available. Then head over to the [tutorials](http://adamfowleruk.github.io/mljs/apidocs/core/tutorial-all.html) list and start from there.
+
 ## MarkLogic World Apr 2013 (V 0.6) release update!
 
 To celebrate my lightning talk session at MarkLogic World on Tue 8th April 2013 I've updated MLDB to include support for in browser, in addition to the default in Node.JS, execution! You can read more about this in:
