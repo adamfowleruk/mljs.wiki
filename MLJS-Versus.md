@@ -33,6 +33,7 @@ Below is a full comparison between the two. I aim before November 2013 for MLJS 
 | - Generic Document View page | No | Yes, via XSLT |
 | - Shadow Queries (Selecting a chart value updates other widgets, but not itself, thus preserving all selectable options) | No (Will instead implement a setUpdateAfterSelect(false) method) | Yes |
 | - OOTB Result Rendering | Yes (XHTML XML, Any XML, Any JSON, plain text, snippets) | Yes (XML only with snippeting? Treats all results like this no matter source document type.)
+| - ML 7 Semantic widgets | Yes - SPARQL query builder, entity list, entity facts | No |
 | - User dashboarding widget | Not yet | No, configurable by admin only in Application Builder |
 | **Tools** | **...** | **...** |
 | - Wizard driven app builder | No | Yes, the Application Builder |
@@ -41,7 +42,6 @@ Below is a full comparison between the two. I aim before November 2013 for MLJS 
 | **Architecture** | **...** | **...** |
 | - Design Target | NodeJS and Browser apps requiring all ML functionality | Browser search applications only |
 | - Technologies required to customise | HTML, CSS, JavaScript only | HTML, CSS, JavaScript, XQuery/XSLT, jQuery knowledge required |
-| - ML 7 Semantic widgets | Yes - SPARQL query builder, entity list, entity facts | No |
 | - Dependencies | HighCharts for charting, none otherwise | HighCharts and jQuery 1.7.1, with jQuery UI 1.8, Heatmap.js, Mxn.js, Google Maps |
 | - Optional library support | Google Kratu, 960.js layout class support | None |
 | - Layout support | External (manage in html code), use HTML and CSS | Internal (define layout in Application Builder, or search context linking via parent html element), use HTML, CSS, XSLT |
