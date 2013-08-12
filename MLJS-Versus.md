@@ -3,9 +3,11 @@ This page compares MLJS against other alternatives. If you think of one I've mis
 ##MLJS vs. Visualisation Widgets
 MarkLogic includes some built in Visualisation Widgets. These are used extensively by the Application Builder web GUI wizard to create quick start applications. They too wrap the REST API and provide common search and graphing capabilities.
 
-The Vis Widgets are quick to build and app and don't require developer level knowledge. The Application Builder wizard is a great place to start exploring content. Once you go beyond what is provided, however, then customising applications can be tricky.
+The Vis Widgets are quick to build an app and don't require developer level knowledge. The Application Builder wizard is a great place to quickly configure an app and start exploring content. Once you go beyond what is provided, however, then customising applications can be tricky.
 
 Examples include customising how things are displayed - this requires XSLT, and means you lose control over rendering in application code as it's handed off to the server. There are a few things that Vis widgets do provide that MLJS hasn't caught up with yet. This includes a configurable document preview page, bookmarking, google maps, and clickable chart widgets. MLJS does support JSON results displaying though.
+
+Below is a full comparison between the two. I aim before November 2013 for MLJS to surpass what the Visualisation Widgets provide.
 
 | Feature | MLJS | Visualisation Widgets |
 |---|---|---|
