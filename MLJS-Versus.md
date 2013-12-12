@@ -29,20 +29,20 @@ Below is a full comparison between the two. I aim before November 2013 for MLJS 
 | - File Upload Widget | Yes, with Security | No |
 | - XHTML security markings widget| Yes, with Doc properties and triple extraction | No |
 | - Tabular Widget | Yes, Google Kratu | No |
-| - Mapping widget | Not yet | Yes, with heatmaps, point clustering and polygon creation |
-| - Generic Document View page | No | Yes, via XSLT |
-| - Shadow Queries (Selecting a chart value updates other widgets, but not itself, thus preserving all selectable options) | No (Will instead implement a setUpdateAfterSelect(false) method) | Yes |
+| - Mapping widget | Yes, OpenLayers based for maximum interoperability. Includes heatmaps, polygon, radius, bounding box search too | Yes, with heatmaps, point clustering and polygon creation |
+| - Generic Document View page | No (Do have a generic HTML view page), achievable via REST API's GET /v1/document endpoint with XSLT or XQuery transform referenced | Yes, via XSLT |
+| - Shadow Queries (Selecting a chart value updates other widgets, but not itself, thus preserving all selectable options) | No (Will instead implement a setUpdateAfterSelect(false) method, should this be asked for) | Yes |
 | - OOTB Result Rendering | Yes (XHTML XML, Any XML, Any JSON, plain text, snippets) | Yes (XML only with snippeting? Treats all results like this no matter source document type.)
-| - ML 7 Semantic widgets | Yes - SPARQL query builder, entity list, entity facts | No |
-| - User dashboarding widget | Not yet | No, configurable by admin only in Application Builder |
+| - ML 7 Semantic widgets | Yes - SPARQL query builder, entity list, entity facts, graph and document explorer | No |
+| - User dashboarding widget | In development 'Workplace' widget | No, configurable by admin only in Application Builder |
 | **Tools** | **...** | **...** |
-| - Wizard driven app builder | No | Yes, the Application Builder |
+| - Wizard driven app builder | In development 'Workplace' widget | Yes, the Application Builder |
 | - App deploy tool | No, relies on Roxy | Yes, the Application Builder |
-| - API Installation Script | Yes, downloads latest MLJS and copies to your own webapp/Roxy app folder (mljsme.sh) | No, manual download and install |
+| - API Installation Script | Yes, downloads latest MLJS and copies to your own webapp/Roxy app folder (mljsme.sh). Soon to be built in to Roxy too. | No, manual download and install |
 | **Architecture** | **...** | **...** |
 | - Design Target | NodeJS and Browser apps requiring all ML functionality | Browser search applications only |
 | - Technologies required to customise | HTML, CSS, JavaScript only | HTML, CSS, JavaScript, XQuery/XSLT, jQuery knowledge required |
-| - Dependencies | HighCharts for charting, none otherwise | HighCharts and jQuery 1.7.1, with jQuery UI 1.8, Heatmap.js, Mxn.js, Google Maps |
+| - Dependencies | HighCharts for charting (forces need for jQuery), OpenLayers and Heatmaps for mapping | HighCharts and jQuery 1.7.1, with jQuery UI 1.8, Heatmap.js, Mxn.js, Google Maps |
 | - Optional library support | Google Kratu, 960.js layout class support | None |
 | - Layout support | External (manage in html code), use HTML and CSS | Internal (define layout in Application Builder, or search context linking via parent html element), use HTML, CSS, XSLT |
 | **Extensibility** | **...** | **...** |
