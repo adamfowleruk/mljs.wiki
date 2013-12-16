@@ -1,4 +1,4 @@
-[Back to Home](wiki/Home)
+[Back to Home](Home)
 
 This tutorial will get you started with a Node.js application against a MarkLogic V6+ default install very quickly
 
