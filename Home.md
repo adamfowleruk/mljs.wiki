@@ -14,15 +14,10 @@ Welcome to the MLJS wiki!
  - You can also read the [Design document](https://github.com/adamfowleruk/mljs/wiki/Design)
  - Or see the [[Applications developed with mljs]]
 
-## Get the code
- - NodeJS remote install - Install with `npm install mljs`
- - NodeJS download - [\[raw tar.gz\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-nodejs.tar.gz) [\[raw zip\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-nodejs.zip) [\[minified tar.gz\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-nodejs-minified.tar.gz) [\[minified zip\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-nodejs-minified.zip)
- - Browser download - [\[raw tar.gz\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-browser.tar.gz) [\[raw zip\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-browser.zip) [[minified tar.gz]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-browser-minified.tar.gz) [\[minified zip\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-browser-minified.zip)
-
 ## Main Documentation
- - Tutorials site: [\[Online HTML\]](http://adamfowleruk.github.io/mljs/apidocs/core/tutorial-all.html) 
- - All docs online here: [\[Online HTML\]](http://adamfowleruk.github.io/mljs/index.html) 
- - API Doc downloads (Includes samples, tutorials) - [\[tar.gz\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-docs.tar.gz) [\[zip\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-docs.zip)
+ - Tutorials site: [Online HTML](http://adamfowleruk.github.io/mljs/apidocs/core/tutorial-all.html) 
+ - All docs online here: [Online HTML](http://adamfowleruk.github.io/mljs/index.html) 
+ - API Doc downloads (Includes samples, tutorials) - [tar.gz](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-docs.tar.gz) or [zip](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-docs.zip)
  
 ## Further information
  - Keep an eye on [my blog for the keyword mljs](http://adamfowlerml.wordpress.com/tag/mljs/)
