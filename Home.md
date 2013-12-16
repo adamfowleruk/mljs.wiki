@@ -1,5 +1,11 @@
 Welcome to the MLJS wiki!
 
+## Want to get started quickly?
+ - If you're developing a Node.js app, see our Hello Search tutorial (COMING SOON)
+ - If you want to see the browser widgets in action, follow the [Installing the MLJS Browser Samples Application](http://adamfowleruk.github.io/mljs/apidocs/core/tutorial-013-browser-samples-app.html) tutorial
+ - If you want to add MLJS to your own web application,
+
+## Background information
  - Wondering why bother? Read the [[Why Do I Care?]] page
  - If you're wondering how MLJS compares to the Visualisation Widgets, read [MLJS Versus...](https://github.com/adamfowleruk/mljs/wiki/MLJS-Versus)
  - Please read [the API documentation](http://adamfowleruk.github.io/mljs/apidocs/core/index.html) for all samples and functions available
@@ -8,34 +14,19 @@ Welcome to the MLJS wiki!
  - You can also read the [Design document](https://github.com/adamfowleruk/mljs/wiki/Design)
  - Or see the [[Applications developed with mljs]]
 
-## Where to start?
+## Get the code
+ - NodeJS remote install - Install with `npm install mljs`
+ - NodeJS download - [\[raw tar.gz\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-nodejs.tar.gz) [\[raw zip\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-nodejs.zip) [\[minified tar.gz\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-nodejs-minified.tar.gz) [\[minified zip\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-nodejs-minified.zip)
+ - Browser download - [\[raw tar.gz\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-browser.tar.gz) [\[raw zip\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-browser.zip) [[minified tar.gz]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-browser-minified.tar.gz) [\[minified zip\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-browser-minified.zip)
 
-Best to [Install the MLJS Samples web application](http://adamfowleruk.github.io/mljs/apidocs/core/tutorial-013-browser-samples-app.html) in MarkLogic and browse what is available. Then head over to the [tutorials](http://adamfowleruk.github.io/mljs/apidocs/core/tutorial-all.html) list and start from there.
-
-
-## Installation
-
-`npm install mljs`
-
-Also see the [tutorials](http://adamfowleruk.github.io/mljs/apidocs/core/tutorial-all.html) for installing in to node.js, a Roxy Hybrid app, or your own REST Server application.
-
-## Basic use to save a document, then fetch it again:-
-
-```javascript
-  var mljs = require("mljs");
-  var db = new mljs(); // default options
-  db.save({from: "test", to: "all", body: "wibble"},"/messages/1", {collection: "messages"},function(result) {
-    // now fetch it
-    db.get("/messages/1", function(result) {
-      // now print it
-      console.log("Doc content: " + JSON.stringify(result.doc));
-      // now delete it
-      db.delete("/messages/1", function(result) {
-        console.log("Doc deleted");
-      });
-    });
-  });
-};
-```
-
-Anything else required, please add an issue to the tracker.
+## Main Documentation
+ - Tutorials site: [\[Online HTML\]](http://adamfowleruk.github.io/mljs/apidocs/core/tutorial-all.html) 
+ - All docs online here: [\[Online HTML\]](http://adamfowleruk.github.io/mljs/index.html) 
+ - API Doc downloads (Includes samples, tutorials) - [\[tar.gz\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-docs.tar.gz) [\[zip\]](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-docs.zip)
+ 
+## Further information
+ - Keep an eye on [my blog for the keyword mljs](http://adamfowlerml.wordpress.com/tag/mljs/)
+ - And perhaps the [design principles document](https://github.com/adamfowleruk/mljs/wiki/Design)
+ - See the [future feature planning](https://github.com/adamfowleruk/mljs/blob/master/planning.md)
+ - To determine maturity of each feature, read [test plan progress](https://github.com/adamfowleruk/mljs/blob/master/progress.md)
+ 
