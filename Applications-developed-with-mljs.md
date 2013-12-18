@@ -6,6 +6,7 @@
 * MarkLogic 7 import of legacy RDBMS data in to MarkLogic triple store, interactive query, combined with content search, report building and network link visualisation
 * Powerpoint slide search application, including geospatial search and building a downloadable new PPTX file from selected slides
 * Geospatial search over CSV based information
+* Song catalogue search and summaries, with semantic information
 
 ## Production applications
 None yet that can be disclosed
