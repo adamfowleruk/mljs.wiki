@@ -5,6 +5,7 @@
 * MarkLogic 7 semantic fact extraction (suggest and confirm), interactive visual SPARQL query builder, with compartment security and records management (document library services - dls)
 * MarkLogic 7 import of legacy RDBMS data in to MarkLogic triple store, interactive query, combined with content search, report building and network link visualisation
 * Powerpoint slide search application, including geospatial search and building a downloadable new PPTX file from selected slides
+* Geospatial search over CSV based information
 
 ## Production applications
 None yet that can be disclosed
