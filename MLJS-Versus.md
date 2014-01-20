@@ -24,8 +24,8 @@ Below is a full comparison between the two. I aim before November 2013 for MLJS 
 | - Chart support for aggregations (facet values) | Yes | Yes |
 | - Chart support for in document values | Yes | No |
 | - Charts supported | All HighCharts, multi axes, multi series (Tested Line, Spline, Bar, Stacked Bar, Column, Stacked Column, Area, Stacked Area, Pie) | Pie, Line, Column, Bar only, single series, single axis |
-| - Charts navigable? (Affects facets) | Not yet | Yes (also see shadow queries, below) |
-| - Co-occurence widget | Yes | No |
+| - Charts navigable? (Affects facets) | Yes | Yes (also see shadow queries, below) |
+| - Co-occurence widget | Yes, navigable too | No |
 | - File Upload Widget | Yes, with Security | No |
 | - XHTML security markings widget| Yes, with Doc properties and triple extraction | No |
 | - Tabular Widget | Yes, Google Kratu | No |
@@ -43,10 +43,10 @@ Below is a full comparison between the two. I aim before November 2013 for MLJS 
 | - Design Target | NodeJS and Browser apps requiring all ML functionality | Browser search applications only |
 | - Technologies required to customise | HTML, CSS, JavaScript only | HTML, CSS, JavaScript, XQuery/XSLT, jQuery knowledge required |
 | - Dependencies | HighCharts for charting (forces need for jQuery), OpenLayers and Heatmaps for mapping | HighCharts and jQuery 1.7.1, with jQuery UI 1.8, Heatmap.js, Mxn.js, Google Maps |
-| - Optional library support | Google Kratu, 960.js layout class support | None |
-| - Layout support | External (manage in html code), use HTML and CSS | Internal (define layout in Application Builder, or search context linking via parent html element), use HTML, CSS, XSLT |
+| - Optional library support | Google Kratu, 960.css layout class support | None |
+| - Layout support | Yes, via Workplace (Will also support layouts within layouts soon) | Internal (define layout in Application Builder, or search context linking via parent html element), use HTML, CSS, XSLT |
 | **Extensibility** | **...** | **...** |
-| - Core API supported | create, destroy, exists for DB and REST endpoint, save, delete, get, search (various), sparql, saveGraph, deleteGraph, mergeGraph, (get)graph, metadata, merge (JSON), search option saving/fetching, values (for cooccurence), subcollections, being/commit/rollback transaction, custom extensions, search query builder helper, search options builder helper, generic event publish/subscribe, search context object, index missing reporting for installed search options | search, get only |
-| Controllers per page | Unlimited, configured via calling searchcontext.register() on new widgets, anywhere in the page | Within specified parent container of page, configured by physical placement within parent div. Normally single controller per page (Singleton pattern) |
+| - Core API supported | far too many to list now. All search API, including options, semantic graph manipulation and query, some admin functions, config functions, custom REST API extensions | search, get only |
+| Controllers per page | Unlimited, supporting dashboard UIs | Within specified parent container of page, configured by physical placement within parent div. Normally single controller per page (Singleton pattern) |
 | - Core extensions | Yes, via do() method, wraps all communication | No, communicator object is internal only and not exposed for general use |
 | - Widget extensions | Yes, just use core mljs.js file, widgets css as base | Yes, via ML.createWidget | 
