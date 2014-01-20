@@ -50,3 +50,15 @@ Below is a full comparison between the two. I aim before November 2013 for MLJS 
 | Controllers per page | Unlimited, supporting dashboard UIs | Within specified parent container of page, configured by physical placement within parent div. Normally single controller per page (Singleton pattern) |
 | - Core extensions | Yes, via do() method, wraps all communication | No, communicator object is internal only and not exposed for general use |
 | - Widget extensions | Yes, just use core mljs.js file, widgets css as base | Yes, via ML.createWidget | 
+
+##MLJS Versus Angular.js
+
+I get asked a lot why I don't support jQuery or Angular.js. Simple answer is I don't provide (or enforce) any particular page controller or widget building library. I don't want to force a dependency on you, the developer/integrator, unless I absolutely have to.
+
+It's not that I'm anti these libraries, just that I don't want to force people to use one or the other. You can still use them to create your own widgets, or manage a page that MLJS widgets are just a part of. This provides the best of both worlds - access to rich MLJS functionality with the ability to plug in any framework you like.
+
+Angular.js is great for data binding apps. E.g. document creation and editing I can see a really good fit for Angular. Even for overarching page controllers it makes sense. I don't personally believe it makes sense for a search interface where you don't really bind data. 
+
+I also don't think it could elegantly handle the complex interrelationships that exist in a typical MarkLogic search page - with sorting, paging, facets etc. being affected by a range of activities. This will always require a middle tier app level controller like the Context objects in MLJS.
+
+I think use Angular.js for data binding (document creation/editing) and an overall page Controller - but when it comes to visualisation widgets or inter widget communication, or communication with MarkLogic Server itself, use MLJS.
