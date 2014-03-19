@@ -21,4 +21,5 @@ Welcome to the MLJS wiki!
 ## Further information
  - Keep an eye on [my blog for the keyword mljs](http://adamfowlerml.wordpress.com/tag/mljs/)
  - See the [future feature planning](https://github.com/adamfowleruk/mljs/blob/dev/planning.md)
+ - Want to help out? Read [How you can Contribute](wiki/Contribute)
  
