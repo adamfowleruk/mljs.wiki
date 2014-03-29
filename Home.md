@@ -2,7 +2,7 @@ Welcome to the MLJS wiki!
 
 ## Want to get started quickly?
  - If you're developing a Node.js app, see our [Hello Search](wiki/Hello-Search) tutorial
- - If you want to see the browser widgets in action, have a look at the [Gallery], then follow the [Installing the MLJS Browser Samples Application](http://adamfowleruk.github.io/mljs/apidocs/core/tutorial-013-browser-samples-app.html) tutorial
+ - If you want to see the browser widgets in action, have a look at the [Gallery](Gallery), then follow the [Installing the MLJS Browser Samples Application](http://adamfowleruk.github.io/mljs/apidocs/core/tutorial-013-browser-samples-app.html) tutorial
  - If you want to add MLJS to your own web application, watch the [Video Tutorials](http://adamfowleruk.github.io/mljs/apidocs/core/tutorial-011-browser-create-app.html)
 
 ## Background information
