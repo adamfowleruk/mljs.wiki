@@ -1,6 +1,6 @@
 Below are some visual examples of MLJS in action.
 
-# MLJS Browser API Widgets
+## MLJS Browser API Widgets
 
 
 <table>
@@ -48,7 +48,7 @@ Below are some visual examples of MLJS in action.
 </tr>
 </table>
 
-# Applications built with MLJS
+## Applications built with MLJS
 
 <table>
 <tr height="207" valign="top">
