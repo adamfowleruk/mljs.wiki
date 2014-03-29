@@ -55,6 +55,6 @@ Below are some visual examples of MLJS in action.
     <td>Situational Awareness<br><a href=""><img src="https://github.com/adamfowleruk/mljs/raw/master/documentation/gallery/" width="202"></a></td>
     <td>RDBMS to RDF<br><a href=""><img src="https://github.com/adamfowleruk/mljs/raw/master/documentation/gallery/" width="202"></a></td>
     <td>Social Media Search<br><a href=""><img src="https://github.com/adamfowleruk/mljs/raw/master/documentation/gallery/" width="202"></a></td>
-    <td>?<br><a href=""><img src="https://github.com/adamfowleruk/mljs/raw/master/documentation/gallery/" width="202"></a></td>
+    <td>MLJS Rest Test<br><a href=""><img src="https://github.com/adamfowleruk/mljs/raw/master/documentation/gallery/" width="202"></a></td>
 </tr>
 </table>
