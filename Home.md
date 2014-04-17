@@ -8,6 +8,7 @@ Welcome to the MLJS wiki!
 ## Background information
  - Wondering why bother? Read the [[Why Do I Care?]] page
  - If you're wondering how MLJS compares to the Visualisation Widgets, read [MLJS Versus...](https://github.com/adamfowleruk/mljs/wiki/MLJS-Versus)
+ - If you're wondering how MLJS interacts with other JavaScript projects, read [MLJS With...](https://github.com/adamfowleruk/mljs/wiki/MLJS-With)
  - Please read [the API documentation](http://adamfowleruk.github.io/mljs/apidocs/core/index.html) for all samples and functions available
  - To avoid event driven programming { braces hell } please [read the style sample](https://github.com/adamfowleruk/mljs/blob/master/samples/001-code-style.js) for hints and tips
  - You can also read the [Design document](https://github.com/adamfowleruk/mljs/wiki/Design)
