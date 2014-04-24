@@ -42,7 +42,7 @@ Below are some visual examples of MLJS in action.
 </tr>
 <tr height="207" valign="top">
     <td>Error<br><a href="Error"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/error.png" width="202"></a></td>
-    <td>Workplace<br><a href="Workplace"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/workplace.png" width="202"></a></td>
+    <td>Workplace<br><a href="Workplace"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/workplaceadmin.png" width="202"></a></td>
     <td>Address bar<br><a href="Address-Bar"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/addressbar.png" width="202"></a></td>
     <td>Config wrapper<br><a href="Config-Wrapper"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/configwrapper.png" width="202"></a></td>
 </tr>
