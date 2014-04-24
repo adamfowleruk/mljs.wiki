@@ -18,7 +18,7 @@ Below are some visual examples of MLJS in action.
 </tr>
 <tr height="207" valign="top">
     <td>Advanced Search<br><a href="Advanced-Search"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/advancedsearch.png" width="202"></a></td>
-    <td>Co-occurrence<br><a href="Co-occurrence"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/cooccurrence.png" width="202"></a></td>
+    <td>Co-occurrence<br><a href="Co-occurrence"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/cooccurence.png" width="202"></a></td>
     <td>Create<br><a href="Create"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/create.png" width="202"></a></td>
     <td>Doc Head Viewer<br><a href="Doc-Head-Viewer"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/docheadviewer.png" width="202"></a></td>
 </tr>
