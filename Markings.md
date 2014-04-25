@@ -1,0 +1,3 @@
+Fig 1. The Markings widget. This shows XHTML doc content split in to sections, delimited by headings in HTML or short paragraphs (E.g. from document filter output in MarkLogic) - security can be specified in document that is honoured by XSLT output in search and document views. The right hand side shows semantic fact extraction from related paragraphs. These are saved with the same security as their sections. Triples extracted by configuring a namespaced element in the XML and linking it to an Ontology subject type.
+
+<img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/markings.png" />
