@@ -1,7 +1,13 @@
-Fig 1. Search facets for a German app with customised CSS
+Fig 1. Is just a smaller version of figure 2, so not shown
 
-<img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/searchfacets.png" />
-
-Fig 2. Search facets by default in MLJS
+Fig 2. Facets from the mljs rest app using bootstrap classes
 
 <img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/searchfacets-2.png" />
+
+Fig 3. Search facets by default in MLJS (old styles)
+
+<img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/searchfacets-3.png" />
+
+Fig 4. Search facets for a German app with customised CSS
+
+<img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/searchfacets-4.png" />
