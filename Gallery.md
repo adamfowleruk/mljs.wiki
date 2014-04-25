@@ -30,12 +30,12 @@ Below are some visual examples of MLJS in action.
 </tr>
 <tr height="207" valign="top">
     <td>Entity Facts<br><a href="Entity-Facts"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/entityfacts.png" width="202"></a></td>
-    <td>Graph Explorer<br><a href="Graph-Explorer"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/graphexplorer.png" width="202"></a></td>
+    <td>Graph Explorer<br><a href="Graph-Explorer"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/explorer.png" width="202"></a></td>
     <td>HighCharts<br><a href="HighCharts"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/highcharts.png" width="202"></a></td>
     <td>Kratu<br><a href="Kratu"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/kratu.png" width="202"></a></td>
 </tr>
 <tr height="207" valign="top">
-    <td>Markings<br><a href="Markings"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/markings" width="202"></a></td>
+    <td>Markings<br><a href="Markings"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/markings.png" width="202"></a></td>
     <td>OpenLayers Maps<br><a href="OpenLayers-Maps"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/openlayers.png" width="202"></a></td>
     <td>Profile<br><a href="Profile"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/profile.png" width="202"></a></td>
     <td>RDB2RDF<br><a href="RDB2RDF"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/rdb2rdf.png" width="202"></a></td>
