@@ -12,6 +12,10 @@ I have a bower repo containing production MLJS webapp code. The package is calle
 
 The Workplace is a working HTML 5 MarkLogic REST application. You can download this app and it's Roxy deployer from the [dist folder](https://github.com/adamfowleruk/mljs/tree/master/dist) on GitHub. Install documentation and video coming soon... 
 
+## Use Roxy to create a Hybrid app
+
+Check out this [Video Tutorial](http://adamfowleruk.github.io/mljs/apidocs/core/tutorial-011-browser-create-app.html) for creating your own app in MLJS using a Roxy hybrid XQuery / REST API MLJS app.
+
 ## Download the production tar ball
 
 There is a [Zip](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-browser-prod.zip?raw=true) and [tar.gz](https://github.com/adamfowleruk/mljs/blob/master/dist/mljs-browser-prod.tar.gz?raw=true) download of the production css, images and js for MLJS. Feel free to grab them and install in your own webapp.
