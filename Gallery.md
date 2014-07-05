@@ -29,7 +29,7 @@ Below are some visual examples of MLJS in action.
     <td>Sparql Results<br><a href="Sparql-Results"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/sparqlresults.png" width="202"></a></td>
 </tr>
 <tr height="207" valign="top">
-    <td>Entity Facts<br><a href="Entity-Facts"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/entityfacts.png" width="202"></a></td>
+    <td>Entity Facts / Infobox<br><a href="Entity-Facts"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/entityfacts.png" width="202"></a></td>
     <td>Graph Explorer<br><a href="Graph-Explorer"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/explorer.png" width="202"></a></td>
     <td>HighCharts<br><a href="HighCharts"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/highcharts.png" width="202"></a></td>
     <td>Kratu<br><a href="Kratu"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/kratu.png" width="202"></a></td>
