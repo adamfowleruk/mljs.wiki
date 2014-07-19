@@ -6,9 +6,10 @@ Welcome to the MLJS wiki!
  - Learn how to use MLJS in my Node.js application, by reviewing the [Hello Search](wiki/Hello-Search) tutorial
 
 ## Latest Release - 1.4 April 2014
- - todo
- - todo
- - Read the full [Release Notes](wiki/Release Notes/2014-04)
+ - Reworked search results rendering to include multiple pluggable areas - title, summary, metadata, button bar, preview, links, facts
+ - Added metadata extraction to search results by default, and support for viewing generic XML/XHTML document with XSLT
+ - Various documentation updates, including a 1 day MLJS workshop tutorial
+ - Read the full [Release Notes](wiki/Release Notes 2014 04)
 
 ## Looking for intro information?
  - Wondering why bother? Read the [[Why Do I Care?]] page
