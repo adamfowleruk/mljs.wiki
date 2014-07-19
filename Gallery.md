@@ -51,9 +51,12 @@ Below are some visual examples of MLJS in action.
 
 <table>
 <tr height="207" valign="top">
+    <td>Workplace Application<br><a href="Workplace Application Images"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/app-workplace.png" width="202"></a></td>
     <td>Situational Awareness<br><a href="App Situational Awareness"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/app-sitaware.png" width="202"></a></td>
     <td>MLJS Rest Test<br><a href="App MLJS REST"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/app-mljsrest.png" width="202"></a></td>
     <td>RDBMS to RDF<br><a href="App RDB2RDF"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/app-rdb2rdf.png" width="202"></a></td>
+</tr>
+<tr height="207" valign="top">
     <td>Social Media Search<br><a href="App Social Media"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/app-socialmedia.png" width="202"></a></td>
 </tr>
 </table>
