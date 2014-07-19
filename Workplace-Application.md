@@ -14,3 +14,9 @@ The Workplace Application makes use of the several Workplace related widgets in 
 Good! It's intended to reduce application creation times from weeks to hours. Time is critical both in pre-sales when creating new customer demonstrations, but also to the customers themselves when building solutions.
 
 The Workplace Application shows how easy it is to create re-usable browser widgets and make them easy to link together in a multi page application.
+
+Take a look at the [Workplace Application Images](wiki/Workplace Application Images) for details
+
+## How to install it
+
+COMING SOON - ONCE I'VE WRITTEN THE INSTALL SCRIPT!
