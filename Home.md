@@ -7,7 +7,6 @@ Welcome to the MLJS wiki!
 
 ## Looking for intro information?
  - Wondering why bother? Read the [[Why Do I Care?]] page
- - If you're developing a Node.js app, see our [Hello Search](wiki/Hello-Search) tutorial
  - Show me the MLJS Browser Widgets! - Visit the [Gallery](Gallery)
 
 ## Main Documentation
