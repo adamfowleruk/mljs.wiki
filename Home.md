@@ -5,6 +5,11 @@ Welcome to the MLJS wiki!
  - Learn how to integrate MLJS widgets using JavaScript, by reviewing the [Sample Application](http://adamfowleruk.github.io/mljs/apidocs/core/tutorial-013-browser-samples-app.html)
  - Learn how to use MLJS in my Node.js application, by reviewing the [Hello Search](wiki/Hello-Search) tutorial
 
+## Latest Release - 1.4 April 2014
+ - todo
+ - todo
+ - Read the full [Release Notes](wiki/Release Notes/2014-04)
+
 ## Looking for intro information?
  - Wondering why bother? Read the [[Why Do I Care?]] page
  - Show me the MLJS Browser Widgets! - Visit the [Gallery](Gallery)
