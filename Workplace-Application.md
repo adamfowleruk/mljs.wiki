@@ -19,4 +19,7 @@ Take a look at the [Workplace Application Images](wiki/Workplace Application Ima
 
 ## How to install it
 
-COMING SOON - ONCE I'VE WRITTEN THE INSTALL SCRIPT!
+1. Download the [app-workplace.tar.gz](https://github.com/adamfowleruk/mljs/blob/master/dist/app-workplace.tar.gz?raw=true) file from the dist folder
+2. Unzip to a new directory
+3. Change in to the dist/app-workplace directory
+4. Follow the README.md instructions (open with a text editor)
