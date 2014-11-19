@@ -43,7 +43,9 @@ Below are some visual examples of MLJS in action.
 </tr>
 <tr height="207" valign="top">
     <td>Address bar<br><a href="Address-Bar"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/addressbar.png" width="202"></a></td>
-<td></td><td></td><td></td>
+<td>
+Keylines graph<br><a href="Keylines"><img src="https://raw.githubusercontent.com/adamfowleruk/mljs/dev/documentation/gallery/keylines.png" width="202"></a>
+</td><td></td><td></td>
 </tr>
 </table>
 
