@@ -29,7 +29,6 @@ Create a file called hellosearch.js with the following content:-
       });
     });
   });
-};
 ```
 
 Now execute this with:-
